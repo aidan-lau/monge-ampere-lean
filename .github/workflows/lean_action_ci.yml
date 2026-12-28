@@ -1,0 +1,89 @@
+name: Lean build and audit
+
+# Runs on pushes to `main` that change a file the result depends on, and when started by hand
+# (Actions tab, "Run workflow"). Other pushes, such as README edits, do not start it.
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**.lean'
+      - lean-toolchain
+      - lakefile.toml
+      - lake-manifest.json
+      - frozen-manifest.json
+      - comparator.json
+      - 'scripts/**'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # Checks of the source text; they need no Lean and take seconds.
+  text:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Check frozen statements against the manifest
+        run: python3 scripts/check_frozen_anchors.py
+
+      - name: Check module headers and file sizes
+        run: python3 scripts/check_modules.py
+
+      - name: Check that the comparator files are up to date
+        run: python3 scripts/make_challenge.py --check
+
+  build:
+    needs: text
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Free runner disk space
+        run: |
+          set -Eeuo pipefail
+          # Only remove preinstalled, unused SDKs on disposable hosted runners.
+          if [[ "${RUNNER_ENVIRONMENT:-}" == github-hosted ]]; then
+            sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+            sudo docker image prune --all --force > /dev/null || true
+          fi
+          df -h .
+
+      - name: Install elan
+        run: |
+          set -Eeuo pipefail
+          curl -sSfL https://elan.lean-lang.org/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Restore the project build
+        uses: actions/cache/restore@v4
+        with:
+          path: .lake/build
+          key: lake-build-${{ runner.os }}-${{ hashFiles('lean-toolchain', 'lake-manifest.json') }}-${{ github.sha }}-${{ github.run_attempt }}
+          restore-keys: lake-build-${{ runner.os }}-${{ hashFiles('lean-toolchain', 'lake-manifest.json') }}-
+
+      - name: Fetch the Mathlib build cache
+        run: lake exe cache get
+
+      - name: Build
+        id: build
+        timeout-minutes: 300
+        run: lake build
+
+      # Also after a failed or timed-out build, so that the next run continues from there.
+      - name: Save the project build
+        if: always() && steps.build.outcome != 'skipped'
+        uses: actions/cache/save@v4
+        with:
+          path: .lake/build
+          key: lake-build-${{ runner.os }}-${{ hashFiles('lean-toolchain', 'lake-manifest.json') }}-${{ github.sha }}-${{ github.run_attempt }}
+
+      - name: Audit axioms and statement surface
+        run: lake env lean --run scripts/Audit.lean

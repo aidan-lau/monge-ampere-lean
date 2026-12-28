@@ -1,0 +1,66 @@
+name: Comparator
+
+# Rebuilds the library from a clean checkout in a sandbox and checks, with `lake comparator`, that
+# it proves the statements of `MongeAmpereChallenge.lean`, uses only the three standard axioms and
+# is accepted by the Lean kernel.
+
+# Runs only when started by hand: Actions tab, "Run workflow".
+on:
+  workflow_dispatch:
+    inputs:
+      paranoid:
+        description: Also run the other checkers bundled with Lean (slower)
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  comparator:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Check that the comparator files are up to date
+        run: python3 scripts/make_challenge.py --check
+
+      - name: Free runner disk space
+        run: |
+          set -Eeuo pipefail
+          # Only remove preinstalled, unused SDKs on disposable hosted runners.
+          if [[ "${RUNNER_ENVIRONMENT:-}" == github-hosted ]]; then
+            sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL
+            sudo docker image prune --all --force > /dev/null || true
+          fi
+          df -h .
+
+      # `lake comparator` builds in a bubblewrap sandbox. Ubuntu 24.04 blocks the user namespaces
+      # that the sandbox needs unless this setting is changed.
+      - name: Install the sandbox
+        run: |
+          set -Eeuo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq bubblewrap
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+
+      - name: Install elan
+        run: |
+          set -Eeuo pipefail
+          curl -sSfL https://elan.lean-lang.org/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      # Mathlib's own cache is trusted. The build of this library is deliberately not restored from
+      # an earlier run: the check is only meaningful on a clean build.
+      - name: Fetch the Mathlib build cache
+        run: lake exe cache get
+
+      - name: Compare
+        env:
+          PARANOID: ${{ inputs.paranoid && '--paranoid' || '' }}
+        run: lake comparator --config comparator.json $PARANOID

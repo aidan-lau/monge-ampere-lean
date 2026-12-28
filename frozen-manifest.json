@@ -1,0 +1,3255 @@
+{
+  "schema_version": 1,
+  "manifest_state": "AUTHOR_APPROVED",
+  "seal_limits": {
+    "max_body_lines": 3,
+    "max_body_bytes": 400
+  },
+  "anchors": [
+    {
+      "id": "det_hessian_ge_v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-08",
+        "approval_ref": "author-approval:thm1-statement-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990-r1",
+        "range": "def:viscosity.V1"
+      },
+      "contract": {
+        "id": "def:viscosity.V1",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/StrictConvexity/DetHessianGE.lean",
+      "export": "MongeAmpere.DetHessianGE",
+      "split_policy": {
+        "source_group": "def:viscosity.V1",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:thm1-statement-v1"
+      },
+      "abi_sha256": "9b1601ab2f161f59649c9f35906968251d7b7bf62108005c41b00d6462f3dfbb",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "d07326b546b6e24568077b243bdb1bd37a126506edf56b4557b9e1d56247ef57"
+    },
+    {
+      "id": "det_hessian_le_v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-08",
+        "approval_ref": "author-approval:thm1-statement-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990-r1",
+        "range": "def:viscosity.V2"
+      },
+      "contract": {
+        "id": "def:viscosity.V2",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/StrictConvexity/DetHessianLE.lean",
+      "export": "MongeAmpere.DetHessianLE",
+      "split_policy": {
+        "source_group": "def:viscosity.V2",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:thm1-statement-v1"
+      },
+      "abi_sha256": "7d64b7cb368f6a3e1d5e3d486ca51bc0271d4ee4d4717207479f56ed6abf8d5b",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "5e8dd035feeec2cf587e16ba7ef10414bf9087ea2699e10a69e4aff9b62eb947"
+    },
+    {
+      "id": "thm_1_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-08",
+        "approval_ref": "author-approval:thm1-statement-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990-r1",
+        "range": "thm:1"
+      },
+      "contract": {
+        "id": "thm:1",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/StrictConvexity/ExtremePointsZeroSetEqEmpty.lean",
+      "export": "MongeAmpere.extremePoints_zeroSet_eq_empty",
+      "implementation": {
+        "module": "MongeAmpere.StrictConvexity.LocalizationTheorem",
+        "export": "MongeAmpere.Proofs.extremePoints_zeroSet_eq_empty"
+      },
+      "split_policy": {
+        "source_group": "thm:1",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:thm1-statement-v1"
+      },
+      "abi_sha256": "d95802c40f7a7cc9debb0e025e6d4229a6d6cf27dd7bcb3fbcf9db22a0b8ac3c",
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Statements/StrictConvexity/DetHessianGE.lean",
+          "sha256": "d07326b546b6e24568077b243bdb1bd37a126506edf56b4557b9e1d56247ef57"
+        },
+        {
+          "path": "MongeAmpere/Statements/StrictConvexity/DetHessianLE.lean",
+          "sha256": "5e8dd035feeec2cf587e16ba7ef10414bf9087ea2699e10a69e4aff9b62eb947"
+        }
+      ],
+      "state": "SEALED",
+      "prefix_sha256": "c7370cba0faf3321dee0c83a656705a5b3ba288ba2f037366b90e7fb3b4eb8f1",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "srp_setup_subgradientimage_v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-08",
+        "approval_ref": "author-approval:caffarelli1991-declarations-review",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1991-r1",
+        "range": "srp:setup.subgradientImage"
+      },
+      "contract": {
+        "id": "srp:setup.subgradientImage",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/InteriorC1Alpha/SubgradientImage.lean",
+      "export": "MongeAmpere.subgradientImage",
+      "split_policy": {
+        "source_group": "srp:setup.subgradientImage",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:caffarelli1991-declarations-review"
+      },
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "e23f33d30682d28fcda9b2fc8e20045a4617a6f0708c3dfcd6c0223ea0e7d3ac",
+      "abi_sha256": "ec6d2b441383a2cab2d90481586bf9fc371015bdacc154e6283c5fb68eaa6f98"
+    },
+    {
+      "id": "srp_setup_measureformula_v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-08",
+        "approval_ref": "author-approval:caffarelli1991-declarations-review",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1991-r1",
+        "range": "srp:setup.measureFormula"
+      },
+      "contract": {
+        "id": "srp:setup.measureFormula",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/InteriorC1Alpha/IsAlexandrovMeasure.lean",
+      "export": "MongeAmpere.IsAlexandrovMeasure",
+      "split_policy": {
+        "source_group": "srp:setup.measureFormula",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:caffarelli1991-declarations-review"
+      },
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Statements/InteriorC1Alpha/SubgradientImage.lean",
+          "sha256": "e23f33d30682d28fcda9b2fc8e20045a4617a6f0708c3dfcd6c0223ea0e7d3ac"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "f644beda2754ca9049486201a1bacc3d22de3fcddac72ef0f9f545a0fb812be0",
+      "abi_sha256": "5294f105ee60b02a4a6516db019d2cc4c84f6620da42230ecb5523149f4d52d0"
+    },
+    {
+      "id": "srp_p1_v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-08",
+        "approval_ref": "author-approval:caffarelli1991-declarations-review",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1991-r1",
+        "range": "srp:p1"
+      },
+      "contract": {
+        "id": "srp:p1",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/InteriorC1Alpha/HasSectionDoubling.lean",
+      "export": "MongeAmpere.HasSectionDoubling",
+      "split_policy": {
+        "source_group": "srp:p1",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:caffarelli1991-declarations-review"
+      },
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Statements/InteriorC1Alpha/SubgradientImage.lean",
+          "sha256": "e23f33d30682d28fcda9b2fc8e20045a4617a6f0708c3dfcd6c0223ea0e7d3ac"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "d1847dd124069ffef5ab65529fa7d14dce8e449b6a7830133523a5c320a5abc3",
+      "abi_sha256": "116b64350ac06a2b939b7bf74600bc5159f0c2e63800e15d3b1a3f19197d8cd8"
+    },
+    {
+      "id": "srp_thm_1_alternative_v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-08",
+        "approval_ref": "author-approval:caffarelli1991-declarations-review",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1991-r1",
+        "range": "srp:thm:1.alternative"
+      },
+      "contract": {
+        "id": "srp:thm:1.alternative",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/InteriorC1Alpha/HasContactSetAlternative.lean",
+      "export": "MongeAmpere.HasContactSetAlternative",
+      "split_policy": {
+        "source_group": "srp:thm:1.alternative",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:caffarelli1991-declarations-review"
+      },
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "9120e64338e75eb7442bdc2b444eccbdcd4061886895f3b4b864c56d3e5ca68a",
+      "abi_sha256": "df516c2b9549aed0ff2f502e0f0b1fcf782193cc33fcbecf9bdd94678f5719df"
+    },
+    {
+      "id": "srp_setup_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-08",
+        "approval_ref": "author-approval:caffarelli1991-declarations-review",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1991-r1",
+        "range": "srp:setup"
+      },
+      "contract": {
+        "id": "srp:setup",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/InteriorC1Alpha/ExistsUniqueAlexandrovMeasure.lean",
+      "export": "MongeAmpere.existsUnique_alexandrovMeasure",
+      "split_policy": {
+        "source_group": "srp:setup",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:caffarelli1991-declarations-review"
+      },
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Statements/InteriorC1Alpha/SubgradientImage.lean",
+          "sha256": "e23f33d30682d28fcda9b2fc8e20045a4617a6f0708c3dfcd6c0223ea0e7d3ac"
+        },
+        {
+          "path": "MongeAmpere/Statements/InteriorC1Alpha/IsAlexandrovMeasure.lean",
+          "sha256": "f644beda2754ca9049486201a1bacc3d22de3fcddac72ef0f9f545a0fb812be0"
+        }
+      ],
+      "state": "SEALED",
+      "implementation": {
+        "module": "MongeAmpere.AlexandrovMeasure.ExistsUnique",
+        "export": "MongeAmpere.Proofs.existsUnique_alexandrovMeasure"
+      },
+      "prefix_sha256": "400816ec082a146b0839cdb53d3e951986e232e7647b3af61bc667bda30aebe2",
+      "suffix_sha256": "bbcc4709bccaf0c756e4ef2bc238648dd8afc01621ba89ed3ed99eff4c8c9538",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      },
+      "abi_sha256": "8809b3aa55b200127635e97335a2742f6e1c5d6c199a4d69d52b21d982c7cb46"
+    },
+    {
+      "id": "srp_lem_1_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-08",
+        "approval_ref": "author-approval:caffarelli1991-declarations-review",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1991-r1",
+        "range": "srp:lem:1"
+      },
+      "contract": {
+        "id": "srp:lem:1",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/InteriorC1Alpha/ExistsVolumeSubgradientImageBoundsOfCentroidMass.lean",
+      "export": "MongeAmpere.exists_volume_subgradientImage_bounds_of_centroid_mass",
+      "split_policy": {
+        "source_group": "srp:lem:1",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:caffarelli1991-declarations-review"
+      },
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Statements/InteriorC1Alpha/SubgradientImage.lean",
+          "sha256": "e23f33d30682d28fcda9b2fc8e20045a4617a6f0708c3dfcd6c0223ea0e7d3ac"
+        }
+      ],
+      "state": "SEALED",
+      "implementation": {
+        "module": "MongeAmpere.AlexandrovMeasure.BoundarySlopeEstimate",
+        "export": "MongeAmpere.Proofs.exists_volume_subgradientImage_bounds_of_centroid_mass"
+      },
+      "prefix_sha256": "a6df4f41a2846af7e818c9859fc4466b83fe7a32d37078daceca63710a374881",
+      "suffix_sha256": "bbcc4709bccaf0c756e4ef2bc238648dd8afc01621ba89ed3ed99eff4c8c9538",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      },
+      "abi_sha256": "1440eab9c25633eb446937dcb8af5a582812a1586e04833ab4e93c3fe23600a6"
+    },
+    {
+      "id": "srp_thm_1_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-08",
+        "approval_ref": "author-approval:caffarelli1991-declarations-review",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1991-r1",
+        "range": "srp:thm:1"
+      },
+      "contract": {
+        "id": "srp:thm:1",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/InteriorC1Alpha/HasContactSetAlternativeOfHasSectionDoubling.lean",
+      "export": "MongeAmpere.hasContactSetAlternative_of_hasSectionDoubling",
+      "split_policy": {
+        "source_group": "srp:thm:1",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:caffarelli1991-declarations-review"
+      },
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Statements/InteriorC1Alpha/SubgradientImage.lean",
+          "sha256": "e23f33d30682d28fcda9b2fc8e20045a4617a6f0708c3dfcd6c0223ea0e7d3ac"
+        },
+        {
+          "path": "MongeAmpere/Statements/InteriorC1Alpha/HasSectionDoubling.lean",
+          "sha256": "d1847dd124069ffef5ab65529fa7d14dce8e449b6a7830133523a5c320a5abc3"
+        },
+        {
+          "path": "MongeAmpere/Statements/InteriorC1Alpha/HasContactSetAlternative.lean",
+          "sha256": "9120e64338e75eb7442bdc2b444eccbdcd4061886895f3b4b864c56d3e5ca68a"
+        }
+      ],
+      "state": "SEALED",
+      "implementation": {
+        "module": "MongeAmpere.C1Alpha.ContactSetAlternative",
+        "export": "MongeAmpere.Proofs.hasContactSetAlternative_of_hasSectionDoubling"
+      },
+      "prefix_sha256": "77d6a3006eb84fa02ae4c0cd3cb60c7bec2e57235513f5897b209864e4e18eed",
+      "suffix_sha256": "bbcc4709bccaf0c756e4ef2bc238648dd8afc01621ba89ed3ed99eff4c8c9538",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      },
+      "abi_sha256": "d4f9f5533f546e2ec0e99db7ce99469f31d1b9261c12bf6dad721f1e50b9875a"
+    },
+    {
+      "id": "srp_thm_1prime_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-08",
+        "approval_ref": "author-approval:caffarelli1991-declarations-review",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1991-r1",
+        "range": "srp:thm:1prime"
+      },
+      "contract": {
+        "id": "srp:thm:1prime",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/InteriorC1Alpha/HasContactSetAlternativeOfTendstoUniformlyOn.lean",
+      "export": "MongeAmpere.hasContactSetAlternative_of_tendstoUniformlyOn",
+      "split_policy": {
+        "source_group": "srp:thm:1prime",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:caffarelli1991-declarations-review"
+      },
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Statements/InteriorC1Alpha/SubgradientImage.lean",
+          "sha256": "e23f33d30682d28fcda9b2fc8e20045a4617a6f0708c3dfcd6c0223ea0e7d3ac"
+        },
+        {
+          "path": "MongeAmpere/Statements/InteriorC1Alpha/HasSectionDoubling.lean",
+          "sha256": "d1847dd124069ffef5ab65529fa7d14dce8e449b6a7830133523a5c320a5abc3"
+        },
+        {
+          "path": "MongeAmpere/Statements/InteriorC1Alpha/HasContactSetAlternative.lean",
+          "sha256": "9120e64338e75eb7442bdc2b444eccbdcd4061886895f3b4b864c56d3e5ca68a"
+        }
+      ],
+      "state": "SEALED",
+      "implementation": {
+        "module": "MongeAmpere.C1Alpha.ContactSetAlternativeLimit",
+        "export": "MongeAmpere.Proofs.hasContactSetAlternative_of_tendstoUniformlyOn"
+      },
+      "prefix_sha256": "cf31cd867a4795cb5dc863e1a007d84c41b568f0391e92b8a338616f7257e296",
+      "suffix_sha256": "bbcc4709bccaf0c756e4ef2bc238648dd8afc01621ba89ed3ed99eff4c8c9538",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      },
+      "abi_sha256": "d2829813f27feaedfbb2acfc81803245f64654658daf6176b7a8c9d07764ead4"
+    },
+    {
+      "id": "srp_lem_2_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-08",
+        "approval_ref": "author-approval:caffarelli1991-declarations-review",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1991-r1",
+        "range": "srp:lem:2"
+      },
+      "contract": {
+        "id": "srp:lem:2",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/InteriorC1Alpha/ExistsSectionConeHalfLeMul.lean",
+      "export": "MongeAmpere.exists_sectionCone_half_le_mul",
+      "split_policy": {
+        "source_group": "srp:lem:2",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:caffarelli1991-declarations-review"
+      },
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Statements/InteriorC1Alpha/SubgradientImage.lean",
+          "sha256": "e23f33d30682d28fcda9b2fc8e20045a4617a6f0708c3dfcd6c0223ea0e7d3ac"
+        },
+        {
+          "path": "MongeAmpere/Statements/InteriorC1Alpha/HasSectionDoubling.lean",
+          "sha256": "d1847dd124069ffef5ab65529fa7d14dce8e449b6a7830133523a5c320a5abc3"
+        }
+      ],
+      "state": "SEALED",
+      "implementation": {
+        "module": "MongeAmpere.C1Alpha.SectionConeImprovement",
+        "export": "MongeAmpere.Proofs.exists_sectionCone_half_le_mul"
+      },
+      "prefix_sha256": "a60cacf8b6a0de153b833881548f1358b1676022361e3db4df89581eff9f7d48",
+      "suffix_sha256": "bbcc4709bccaf0c756e4ef2bc238648dd8afc01621ba89ed3ed99eff4c8c9538",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      },
+      "abi_sha256": "1198d55f59db9a81b11015043d8f08035c8d9cfa035b02eee59c439d640ca94a"
+    },
+    {
+      "id": "srp_thm_2_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-08",
+        "approval_ref": "author-approval:caffarelli1991-declarations-review",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1991-r1",
+        "range": "srp:thm:2"
+      },
+      "contract": {
+        "id": "srp:thm:2",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/InteriorC1Alpha/ExistsHolderGradientBoundOfHasSectionDoubling.lean",
+      "export": "MongeAmpere.exists_holder_gradient_bound_of_hasSectionDoubling",
+      "split_policy": {
+        "source_group": "srp:thm:2",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:caffarelli1991-declarations-review"
+      },
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Statements/InteriorC1Alpha/SubgradientImage.lean",
+          "sha256": "e23f33d30682d28fcda9b2fc8e20045a4617a6f0708c3dfcd6c0223ea0e7d3ac"
+        },
+        {
+          "path": "MongeAmpere/Statements/InteriorC1Alpha/HasSectionDoubling.lean",
+          "sha256": "d1847dd124069ffef5ab65529fa7d14dce8e449b6a7830133523a5c320a5abc3"
+        }
+      ],
+      "state": "SEALED",
+      "implementation": {
+        "module": "MongeAmpere.C1Alpha.HolderGradient",
+        "export": "MongeAmpere.Proofs.exists_holder_gradient_bound_of_hasSectionDoubling"
+      },
+      "prefix_sha256": "7c25e18a6cc20fc2240b6ad4990ccb4407d2327212cf8bd69c2573bd77e0cd2d",
+      "suffix_sha256": "bbcc4709bccaf0c756e4ef2bc238648dd8afc01621ba89ed3ed99eff4c8c9538",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      },
+      "abi_sha256": "01bea6e67d40d88fb443f09de53f9f67579d3b42f6731744e54a729847dc3f5f"
+    },
+    {
+      "id": "srp_bounded_density_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-08",
+        "approval_ref": "author-approval:caffarelli1991-declarations-review",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1991-r1",
+        "range": "srp:bounded-density"
+      },
+      "contract": {
+        "id": "srp:bounded-density",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/InteriorC1Alpha/ExistsHolderOnWithGradientOfDensityBounds.lean",
+      "export": "MongeAmpere.exists_holderOnWith_gradient_of_density_bounds",
+      "split_policy": {
+        "source_group": "srp:bounded-density",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:caffarelli1991-declarations-review"
+      },
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Statements/InteriorC1Alpha/SubgradientImage.lean",
+          "sha256": "e23f33d30682d28fcda9b2fc8e20045a4617a6f0708c3dfcd6c0223ea0e7d3ac"
+        },
+        {
+          "path": "MongeAmpere/Statements/InteriorC1Alpha/IsAlexandrovMeasure.lean",
+          "sha256": "f644beda2754ca9049486201a1bacc3d22de3fcddac72ef0f9f545a0fb812be0"
+        },
+        {
+          "path": "MongeAmpere/Statements/InteriorC1Alpha/HasSectionDoubling.lean",
+          "sha256": "d1847dd124069ffef5ab65529fa7d14dce8e449b6a7830133523a5c320a5abc3"
+        }
+      ],
+      "state": "SEALED",
+      "implementation": {
+        "module": "MongeAmpere.C1Alpha.BoundedDensity",
+        "export": "MongeAmpere.Proofs.exists_holderOnWith_gradient_of_density_bounds"
+      },
+      "prefix_sha256": "60982d09d01b41bb6fa378bc444e96792fbb1d2155b4b6d49b956ae35e7e81fb",
+      "suffix_sha256": "bbcc4709bccaf0c756e4ef2bc238648dd8afc01621ba89ed3ed99eff4c8c9538",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      },
+      "abi_sha256": "918adb5b42ef1023dc7314a7de9dc96371bd888e1984a90fd2f53289bd876e5d"
+    },
+    {
+      "id": "srp_bounded_density_smooth_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-08",
+        "approval_ref": "author-approval:caffarelli1991-declarations-review",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1991-r1",
+        "range": "srp:bounded-density.smooth"
+      },
+      "contract": {
+        "id": "srp:bounded-density.smooth",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/InteriorC1Alpha/IsAlexandrovMeasureWithDensityDetFderivGradient.lean",
+      "export": "MongeAmpere.isAlexandrovMeasure_withDensity_det_fderiv_gradient",
+      "split_policy": {
+        "source_group": "srp:bounded-density.smooth",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:caffarelli1991-declarations-review"
+      },
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Statements/InteriorC1Alpha/SubgradientImage.lean",
+          "sha256": "e23f33d30682d28fcda9b2fc8e20045a4617a6f0708c3dfcd6c0223ea0e7d3ac"
+        },
+        {
+          "path": "MongeAmpere/Statements/InteriorC1Alpha/IsAlexandrovMeasure.lean",
+          "sha256": "f644beda2754ca9049486201a1bacc3d22de3fcddac72ef0f9f545a0fb812be0"
+        }
+      ],
+      "state": "SEALED",
+      "implementation": {
+        "module": "MongeAmpere.AlexandrovMeasure.SmoothDensity",
+        "export": "MongeAmpere.Proofs.isAlexandrovMeasure_withDensity_det_fderiv_gradient"
+      },
+      "prefix_sha256": "487b9207ad8334335e1b2e2cbef5905f5f3395188327d536acc07b5776f6fafd",
+      "suffix_sha256": "bbcc4709bccaf0c756e4ef2bc238648dd8afc01621ba89ed3ed99eff4c8c9538",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      },
+      "abi_sha256": "9c15f751b57e9e5af7eb3d795c002e131a6dcb5a56796cf217511ea9bdbd32ea"
+    },
+    {
+      "id": "def_strict_supporting_v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-08",
+        "approval_ref": "author-approval:cor124-statement-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990-r1",
+        "range": "def:strict.supporting"
+      },
+      "contract": {
+        "id": "def:strict.supporting",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/StrictConvexity/IsSupportingAt.lean",
+      "export": "MongeAmpere.IsSupportingAt",
+      "split_policy": {
+        "source_group": "def:strict",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "author-approval:cor124-statement-v1"
+      },
+      "abi_sha256": "295b10e5efecae634db16972d97449da57daecc530725116a2186f32c110347b",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "e5dff036a564bc0339aa3571a21780fd4bdc8e600363e1b36f1aef17939974bd"
+    },
+    {
+      "id": "def_strict_v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-08",
+        "approval_ref": "author-approval:cor124-statement-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990-r1",
+        "range": "def:strict"
+      },
+      "contract": {
+        "id": "def:strict",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/StrictConvexity/StrictConvexAt.lean",
+      "export": "MongeAmpere.StrictConvexAt",
+      "split_policy": {
+        "source_group": "def:strict",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "author-approval:cor124-statement-v1"
+      },
+      "abi_sha256": "63f58afa63502d944fa17c8a4a32593f2bc5bb12c40dfe28f515438e261a0e95",
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Statements/StrictConvexity/IsSupportingAt.lean",
+          "sha256": "e5dff036a564bc0339aa3571a21780fd4bdc8e600363e1b36f1aef17939974bd"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "a53d11d15a1e28f123f21971f49be727ee71f06e131d4faafd85b721b89a1c19"
+    },
+    {
+      "id": "convex_envelope_v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-08",
+        "approval_ref": "author-approval:cor124-statement-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990-r1",
+        "range": "sec:1.4.convexEnvelope"
+      },
+      "contract": {
+        "id": "sec:1.4.convexEnvelope",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/StrictConvexity/ConvexEnvelope.lean",
+      "export": "MongeAmpere.convexEnvelope",
+      "split_policy": {
+        "source_group": "sec:1.4.convexEnvelope",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:cor124-statement-v1"
+      },
+      "abi_sha256": "38e6195ffc777c08f12626147d7bdda96f48f8fd283cacd4a502fc9fb704fcb2",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "1ac6c5ade053dcf56ba1745d8077db5bfffe0a462ef19b6acbe54b68ef7f1f86"
+    },
+    {
+      "id": "c1alpha_boundary_v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-08",
+        "approval_ref": "author-approval:cor124-statement-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990-r1",
+        "range": "sec:1.6.boundary"
+      },
+      "contract": {
+        "id": "sec:1.6.boundary",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/StrictConvexity/HasC1AlphaBoundary.lean",
+      "export": "MongeAmpere.HasC1AlphaBoundary",
+      "split_policy": {
+        "source_group": "sec:1.6.boundary",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:cor124-statement-v1"
+      },
+      "abi_sha256": "8c3727a32792cd11b88bf358b97a34edae352c4a04c12c020e248c85f249151b",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "4229a633ceba281e71f6302b7657fa2236d8600642cb8f523d63dd3bb414b6df"
+    },
+    {
+      "id": "c1alpha_function_v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-08",
+        "approval_ref": "author-approval:cor124-statement-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990-r1",
+        "range": "sec:1.6.function"
+      },
+      "contract": {
+        "id": "sec:1.6.function",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/StrictConvexity/IsC1Alpha.lean",
+      "export": "MongeAmpere.IsC1Alpha",
+      "split_policy": {
+        "source_group": "sec:1.6.function",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:cor124-statement-v1"
+      },
+      "abi_sha256": "41653cfe36514d2b368f15646180575439f4922a69842f0aaf6bb16f6b6bbf9d",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "468dbf05d14073f159a1316c104bed100367072ae0a0e9d45f9b3ac6aa92b8be"
+    },
+    {
+      "id": "cor_1_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-08",
+        "approval_ref": "author-approval:cor124-statement-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990-r1",
+        "range": "cor:1"
+      },
+      "contract": {
+        "id": "cor:1",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/StrictConvexity/ExistsUniqueIsSupportingAtOfStrictConvexAt.lean",
+      "export": "MongeAmpere.existsUnique_isSupportingAt_of_strictConvexAt",
+      "implementation": {
+        "module": "MongeAmpere.StrictConvexity.DifferentiabilityOfStrictConvexity",
+        "export": "MongeAmpere.Proofs.existsUnique_isSupportingAt_of_strictConvexAt"
+      },
+      "split_policy": {
+        "source_group": "cor:1",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:cor124-statement-v1"
+      },
+      "abi_sha256": "919d25b1d1e5e5fe8e2ab93a32c95ae70f4c2aafa228ad64ce187751327a539c",
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Statements/StrictConvexity/DetHessianGE.lean",
+          "sha256": "d07326b546b6e24568077b243bdb1bd37a126506edf56b4557b9e1d56247ef57"
+        },
+        {
+          "path": "MongeAmpere/Statements/StrictConvexity/DetHessianLE.lean",
+          "sha256": "5e8dd035feeec2cf587e16ba7ef10414bf9087ea2699e10a69e4aff9b62eb947"
+        },
+        {
+          "path": "MongeAmpere/Statements/StrictConvexity/IsSupportingAt.lean",
+          "sha256": "e5dff036a564bc0339aa3571a21780fd4bdc8e600363e1b36f1aef17939974bd"
+        },
+        {
+          "path": "MongeAmpere/Statements/StrictConvexity/StrictConvexAt.lean",
+          "sha256": "a53d11d15a1e28f123f21971f49be727ee71f06e131d4faafd85b721b89a1c19"
+        }
+      ],
+      "state": "SEALED",
+      "prefix_sha256": "5acb76edb4a8e97629edabd71298a213b8a61c8c739d6639b95c5f885979c542",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "cor_2a_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-08",
+        "approval_ref": "author-approval:cor124-statement-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990-r1",
+        "range": "cor2:a"
+      },
+      "contract": {
+        "id": "cor2:a",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/StrictConvexity/StrictConvexAtOfLtConvexEnvelope.lean",
+      "export": "MongeAmpere.strictConvexAt_of_lt_convexEnvelope",
+      "implementation": {
+        "module": "MongeAmpere.StrictConvexity.BelowConvexEnvelope",
+        "export": "MongeAmpere.Proofs.strictConvexAt_of_lt_convexEnvelope"
+      },
+      "split_policy": {
+        "source_group": "cor:2",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "author-approval:cor124-statement-v1"
+      },
+      "abi_sha256": "924518080e3b8d6d18b05e26419d01ce45a0c8c5c4c4e6ab18136fdf8154d247",
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Statements/StrictConvexity/DetHessianGE.lean",
+          "sha256": "d07326b546b6e24568077b243bdb1bd37a126506edf56b4557b9e1d56247ef57"
+        },
+        {
+          "path": "MongeAmpere/Statements/StrictConvexity/DetHessianLE.lean",
+          "sha256": "5e8dd035feeec2cf587e16ba7ef10414bf9087ea2699e10a69e4aff9b62eb947"
+        },
+        {
+          "path": "MongeAmpere/Statements/StrictConvexity/IsSupportingAt.lean",
+          "sha256": "e5dff036a564bc0339aa3571a21780fd4bdc8e600363e1b36f1aef17939974bd"
+        },
+        {
+          "path": "MongeAmpere/Statements/StrictConvexity/StrictConvexAt.lean",
+          "sha256": "a53d11d15a1e28f123f21971f49be727ee71f06e131d4faafd85b721b89a1c19"
+        },
+        {
+          "path": "MongeAmpere/Statements/StrictConvexity/ConvexEnvelope.lean",
+          "sha256": "1ac6c5ade053dcf56ba1745d8077db5bfffe0a462ef19b6acbe54b68ef7f1f86"
+        }
+      ],
+      "state": "SEALED",
+      "prefix_sha256": "0bb4a35aa7f6f0b1f760e7ea641d5142cfb9d22eb3505b59e00fb60084d6fa46",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "cor_2b_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-08",
+        "approval_ref": "author-approval:cor124-statement-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990-r1",
+        "range": "cor2:b"
+      },
+      "contract": {
+        "id": "cor2:b",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/StrictConvexity/ExistsForallDiamSectionLe.lean",
+      "export": "MongeAmpere.exists_forall_diam_section_le",
+      "implementation": {
+        "module": "MongeAmpere.StrictConvexity.SectionDiameterBound",
+        "export": "MongeAmpere.Proofs.exists_forall_diam_section_le"
+      },
+      "split_policy": {
+        "source_group": "cor:2",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "author-approval:cor124-statement-v1"
+      },
+      "abi_sha256": "2003d78c92f0e8335e58074d8625266b64af9136548ffe6a781f4c108a60efce",
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Statements/StrictConvexity/DetHessianGE.lean",
+          "sha256": "d07326b546b6e24568077b243bdb1bd37a126506edf56b4557b9e1d56247ef57"
+        },
+        {
+          "path": "MongeAmpere/Statements/StrictConvexity/DetHessianLE.lean",
+          "sha256": "5e8dd035feeec2cf587e16ba7ef10414bf9087ea2699e10a69e4aff9b62eb947"
+        },
+        {
+          "path": "MongeAmpere/Statements/StrictConvexity/IsSupportingAt.lean",
+          "sha256": "e5dff036a564bc0339aa3571a21780fd4bdc8e600363e1b36f1aef17939974bd"
+        },
+        {
+          "path": "MongeAmpere/Statements/StrictConvexity/ConvexEnvelope.lean",
+          "sha256": "1ac6c5ade053dcf56ba1745d8077db5bfffe0a462ef19b6acbe54b68ef7f1f86"
+        }
+      ],
+      "state": "SEALED",
+      "prefix_sha256": "22898ac6e2785129ffc84bed5bfe204631b5f74d6d05f878d96da35bbf9779e2",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "cor_4_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-08",
+        "approval_ref": "author-approval:cor124-statement-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990-r1",
+        "range": "cor:4"
+      },
+      "contract": {
+        "id": "cor:4",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/StrictConvexity/StrictConvexAtOfC1AlphaBoundaryData.lean",
+      "export": "MongeAmpere.strictConvexAt_of_c1Alpha_boundary_data",
+      "implementation": {
+        "module": "MongeAmpere.StrictConvexity.C1AlphaBoundaryData",
+        "export": "MongeAmpere.Proofs.strictConvexAt_of_c1Alpha_boundary_data"
+      },
+      "split_policy": {
+        "source_group": "cor:4",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:cor124-statement-v1"
+      },
+      "abi_sha256": "15954f6b27370f82cd354edf59061f925a028a2af964a8842a6a2152f4cd0b6f",
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Statements/StrictConvexity/DetHessianGE.lean",
+          "sha256": "d07326b546b6e24568077b243bdb1bd37a126506edf56b4557b9e1d56247ef57"
+        },
+        {
+          "path": "MongeAmpere/Statements/StrictConvexity/DetHessianLE.lean",
+          "sha256": "5e8dd035feeec2cf587e16ba7ef10414bf9087ea2699e10a69e4aff9b62eb947"
+        },
+        {
+          "path": "MongeAmpere/Statements/StrictConvexity/IsSupportingAt.lean",
+          "sha256": "e5dff036a564bc0339aa3571a21780fd4bdc8e600363e1b36f1aef17939974bd"
+        },
+        {
+          "path": "MongeAmpere/Statements/StrictConvexity/StrictConvexAt.lean",
+          "sha256": "a53d11d15a1e28f123f21971f49be727ee71f06e131d4faafd85b721b89a1c19"
+        },
+        {
+          "path": "MongeAmpere/Statements/StrictConvexity/HasC1AlphaBoundary.lean",
+          "sha256": "4229a633ceba281e71f6302b7657fa2236d8600642cb8f523d63dd3bb414b6df"
+        },
+        {
+          "path": "MongeAmpere/Statements/StrictConvexity/IsC1Alpha.lean",
+          "sha256": "468dbf05d14073f159a1316c104bed100367072ae0a0e9d45f9b3ac6aa92b8be"
+        }
+      ],
+      "state": "SEALED",
+      "prefix_sha256": "cd723f4888464635c759da62fe76b475f3ec1594132f1b83f6251f00330fbecc",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "w2p_def_visc_ge_v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-09",
+        "approval_ref": "author-approval:w2p-declarations-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990w2p-r1",
+        "range": "w2p:def:visc.S1"
+      },
+      "contract": {
+        "id": "w2p:def:visc.S1",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/InteriorW2p/DetHessianGEFun.lean",
+      "export": "MongeAmpere.DetHessianGEFun",
+      "split_policy": {
+        "source_group": "w2p:def:visc",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "author-approval:w2p-declarations-v1"
+      },
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "dd76a2b31eb01651cf81bc21489c783eecfd22e356f8c262d2d220a53b724338",
+      "abi_sha256": "f91ff27b4b7c41e9a28289d910c65c1987356645c83b79eb1f85d105d0c4968f"
+    },
+    {
+      "id": "w2p_def_visc_le_v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-09",
+        "approval_ref": "author-approval:w2p-declarations-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990w2p-r1",
+        "range": "w2p:def:visc.S2"
+      },
+      "contract": {
+        "id": "w2p:def:visc.S2",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/InteriorW2p/DetHessianLEFun.lean",
+      "export": "MongeAmpere.DetHessianLEFun",
+      "split_policy": {
+        "source_group": "w2p:def:visc",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "author-approval:w2p-declarations-v1"
+      },
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "cd7cccc323cabf25836f5462602dd080f5e4ed407d0b18639c83915036dd5c65",
+      "abi_sha256": "de3d95e4d03565c8a0ad213ebf239c0d1f268d2f5ef02452a094afd79cc8cad6"
+    },
+    {
+      "id": "w2p_def_weakderiv_v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-09",
+        "approval_ref": "author-approval:w2p-declarations-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990w2p-r1",
+        "range": "w2p:thm:1.weakDeriv"
+      },
+      "contract": {
+        "id": "w2p:thm:1.weakDeriv",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/InteriorW2p/HasWeakDerivOn.lean",
+      "export": "MongeAmpere.HasWeakDerivOn",
+      "split_policy": {
+        "source_group": "w2p:thm:1.weakDeriv",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:w2p-declarations-v1"
+      },
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "1b76ff7592a826267aca1011632c0569dfc404799f09c892fe0030418b772dbe",
+      "abi_sha256": "8386725d9e8d536d818597cb8be49c72f20149422d522657f806924d619b59c7"
+    },
+    {
+      "id": "w2p_def_w2q_v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-09",
+        "approval_ref": "author-approval:w2p-declarations-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990w2p-r1",
+        "range": "w2p:thm:1.w2q"
+      },
+      "contract": {
+        "id": "w2p:thm:1.w2q",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/InteriorW2p/HasW2qBound.lean",
+      "export": "MongeAmpere.HasW2qBound",
+      "split_policy": {
+        "source_group": "w2p:thm:1.w2q",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:w2p-declarations-v1"
+      },
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Statements/InteriorW2p/HasWeakDerivOn.lean",
+          "sha256": "1b76ff7592a826267aca1011632c0569dfc404799f09c892fe0030418b772dbe"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "1427131749f8661a4785809b2a58471b021fe81193afb49c9f831301e93a02da",
+      "abi_sha256": "e095d1cda5607871b6500aa56c788827a34dbf8e953a77294f684ef5af9c30be"
+    },
+    {
+      "id": "w2p_def_c2alpha_v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-09",
+        "approval_ref": "author-approval:w2p-declarations-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990w2p-r1",
+        "range": "w2p:thm:2.c2alpha"
+      },
+      "contract": {
+        "id": "w2p:thm:2.c2alpha",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/InteriorW2p/HasC2AlphaBound.lean",
+      "export": "MongeAmpere.HasC2AlphaBound",
+      "split_policy": {
+        "source_group": "w2p:thm:2.c2alpha",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:w2p-declarations-v1"
+      },
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "d6da279d3b8be1f9e6220d35ea967dbfc663ab4e37ac104115cf21630c57a61e",
+      "abi_sha256": "f3443fee6a43d36a20e139a81d56810b89366e49938a1e9e9c6e6ce93d400264"
+    },
+    {
+      "id": "w2p_def_gauss_v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-09",
+        "approval_ref": "author-approval:w2p-declarations-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990w2p-r1",
+        "range": "w2p:def:gauss"
+      },
+      "contract": {
+        "id": "w2p:def:gauss",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/InteriorW2p/IsViscosityGaussCurvature.lean",
+      "export": "MongeAmpere.IsViscosityGaussCurvature",
+      "split_policy": {
+        "source_group": "w2p:def:gauss",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:w2p-declarations-v1"
+      },
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "fa605717d5db50b2ea7080da2206675235d1cdbd5bedf8df3e95b9fa5df1686e",
+      "abi_sha256": "4c99ce9ce2fb2d88a787ca8b74ab4f9c0e8fd7183a0e7957f6a6873af2edd141"
+    },
+    {
+      "id": "w2p_def_smooth_convex_domain_v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-09",
+        "approval_ref": "author-approval:w2p-declarations-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990w2p-r1",
+        "range": "w2p:F:cns.domain"
+      },
+      "contract": {
+        "id": "w2p:F:cns.domain",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/InteriorW2p/IsSmoothUniformlyConvexDomain.lean",
+      "export": "MongeAmpere.IsSmoothUniformlyConvexDomain",
+      "split_policy": {
+        "source_group": "w2p:F:cns.domain",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:w2p-declarations-v1"
+      },
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "ccc879c3fc6491c01e97393169e3921e88c63456c68b6bcfe4f9c2f8509698b2",
+      "abi_sha256": "cb7fced368892cb15d1d4d4254784fd92c2f10dce73acc8333e72847633e159b"
+    },
+    {
+      "id": "def_gauss_v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-09",
+        "approval_ref": "author-approval:w2p-declarations-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990-r1",
+        "range": "def:gauss"
+      },
+      "contract": {
+        "id": "def:gauss",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/StrictConvexity/HasGaussCurvatureBetween.lean",
+      "export": "MongeAmpere.HasGaussCurvatureBetween",
+      "split_policy": {
+        "source_group": "def:gauss",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:w2p-declarations-v1"
+      },
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "fd9d60e38b75ece4522b4499cddb9221760e174589eda870c48739f263ecacab",
+      "abi_sha256": "381b943351c4fadcfb2e520fd9bc7825519116a1621438e0d5a87a2df571f7c0"
+    },
+    {
+      "id": "w2p_thm_1a_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-09",
+        "approval_ref": "author-approval:w2p-declarations-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990w2p-r1",
+        "range": "w2p:thm:1a"
+      },
+      "contract": {
+        "id": "w2p:thm:1a",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/InteriorW2p/ExistsHasW2qBoundOfDetHessianNearOne.lean",
+      "export": "MongeAmpere.exists_hasW2qBound_of_detHessian_near_one",
+      "split_policy": {
+        "source_group": "w2p:thm:1",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "author-approval:w2p-declarations-v1"
+      },
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Statements/StrictConvexity/DetHessianGE.lean",
+          "sha256": "d07326b546b6e24568077b243bdb1bd37a126506edf56b4557b9e1d56247ef57"
+        },
+        {
+          "path": "MongeAmpere/Statements/StrictConvexity/DetHessianLE.lean",
+          "sha256": "5e8dd035feeec2cf587e16ba7ef10414bf9087ea2699e10a69e4aff9b62eb947"
+        },
+        {
+          "path": "MongeAmpere/Statements/InteriorW2p/HasW2qBound.lean",
+          "sha256": "1427131749f8661a4785809b2a58471b021fe81193afb49c9f831301e93a02da"
+        },
+        {
+          "path": "MongeAmpere/Statements/InteriorW2p/HasWeakDerivOn.lean",
+          "sha256": "1b76ff7592a826267aca1011632c0569dfc404799f09c892fe0030418b772dbe"
+        }
+      ],
+      "state": "SEALED",
+      "implementation": {
+        "module": "MongeAmpere.W2p.DensityNearOne",
+        "export": "MongeAmpere.Proofs.exists_hasW2qBound_of_detHessian_near_one"
+      },
+      "prefix_sha256": "9926254167ad547787c79ca7da94a6fb5b43e383f2276a2bebf60240115d80bc",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      },
+      "abi_sha256": "2021ff77caae54872897d7863f8a2360d9248b5def091d2a0b61c454a1e48bd4"
+    },
+    {
+      "id": "w2p_thm_1b_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-09",
+        "approval_ref": "author-approval:w2p-declarations-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990w2p-r1",
+        "range": "w2p:thm:1b"
+      },
+      "contract": {
+        "id": "w2p:thm:1b",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/InteriorW2p/ExistsHasW2qBoundOfContinuousDensity.lean",
+      "export": "MongeAmpere.exists_hasW2qBound_of_continuous_density",
+      "split_policy": {
+        "source_group": "w2p:thm:1",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "author-approval:w2p-declarations-v1"
+      },
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Statements/InteriorW2p/DetHessianGEFun.lean",
+          "sha256": "dd76a2b31eb01651cf81bc21489c783eecfd22e356f8c262d2d220a53b724338"
+        },
+        {
+          "path": "MongeAmpere/Statements/InteriorW2p/DetHessianLEFun.lean",
+          "sha256": "cd7cccc323cabf25836f5462602dd080f5e4ed407d0b18639c83915036dd5c65"
+        },
+        {
+          "path": "MongeAmpere/Statements/InteriorW2p/HasW2qBound.lean",
+          "sha256": "1427131749f8661a4785809b2a58471b021fe81193afb49c9f831301e93a02da"
+        },
+        {
+          "path": "MongeAmpere/Statements/InteriorW2p/HasWeakDerivOn.lean",
+          "sha256": "1b76ff7592a826267aca1011632c0569dfc404799f09c892fe0030418b772dbe"
+        }
+      ],
+      "state": "SEALED",
+      "implementation": {
+        "module": "MongeAmpere.W2p.ContinuousDensity",
+        "export": "MongeAmpere.Proofs.exists_hasW2qBound_of_continuous_density"
+      },
+      "prefix_sha256": "8aef6119ca19b4e35ceedae1e245dccde03662ccefb17987b133375e7e83713c",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      },
+      "abi_sha256": "aee21134f9777a33e3844cd8be196473daf82d596875bea9bf0cf0b9c86f972d"
+    },
+    {
+      "id": "w2p_thm_2_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-09",
+        "approval_ref": "author-approval:w2p-declarations-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990w2p-r1",
+        "range": "w2p:thm:2"
+      },
+      "contract": {
+        "id": "w2p:thm:2",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/InteriorW2p/ExistsHasC2AlphaBoundOfHolderDensity.lean",
+      "export": "MongeAmpere.exists_hasC2AlphaBound_of_holder_density",
+      "split_policy": {
+        "source_group": "w2p:thm:2",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:w2p-declarations-v1"
+      },
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Statements/InteriorW2p/DetHessianGEFun.lean",
+          "sha256": "dd76a2b31eb01651cf81bc21489c783eecfd22e356f8c262d2d220a53b724338"
+        },
+        {
+          "path": "MongeAmpere/Statements/InteriorW2p/DetHessianLEFun.lean",
+          "sha256": "cd7cccc323cabf25836f5462602dd080f5e4ed407d0b18639c83915036dd5c65"
+        },
+        {
+          "path": "MongeAmpere/Statements/InteriorW2p/HasC2AlphaBound.lean",
+          "sha256": "d6da279d3b8be1f9e6220d35ea967dbfc663ab4e37ac104115cf21630c57a61e"
+        }
+      ],
+      "state": "SEALED",
+      "implementation": {
+        "module": "MongeAmpere.InteriorC2Alpha.InteriorEstimate",
+        "export": "MongeAmpere.Proofs.exists_hasC2AlphaBound_of_holder_density"
+      },
+      "prefix_sha256": "d6b0ba5cc73f1841ab110ea590a96058de687d610d293e7eaea08252ae413667",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      },
+      "abi_sha256": "e2b16fc230b56d8d334403e9330ba6cf55bfa7499f639352308d6718ad26c74e"
+    },
+    {
+      "id": "w2p_thm_L_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-09",
+        "approval_ref": "author-approval:w2p-declarations-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990w2p-r1",
+        "range": "w2p:thm:L"
+      },
+      "contract": {
+        "id": "w2p:thm:L",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/InteriorW2p/ExistsHasW2qBoundAndHasC2AlphaBoundOfStrictConvexAt.lean",
+      "export": "MongeAmpere.exists_hasW2qBound_and_hasC2AlphaBound_of_strictConvexAt",
+      "split_policy": {
+        "source_group": "w2p:thm:L",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:w2p-declarations-v1"
+      },
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Statements/StrictConvexity/IsSupportingAt.lean",
+          "sha256": "e5dff036a564bc0339aa3571a21780fd4bdc8e600363e1b36f1aef17939974bd"
+        },
+        {
+          "path": "MongeAmpere/Statements/StrictConvexity/StrictConvexAt.lean",
+          "sha256": "a53d11d15a1e28f123f21971f49be727ee71f06e131d4faafd85b721b89a1c19"
+        },
+        {
+          "path": "MongeAmpere/Statements/InteriorW2p/DetHessianGEFun.lean",
+          "sha256": "dd76a2b31eb01651cf81bc21489c783eecfd22e356f8c262d2d220a53b724338"
+        },
+        {
+          "path": "MongeAmpere/Statements/InteriorW2p/DetHessianLEFun.lean",
+          "sha256": "cd7cccc323cabf25836f5462602dd080f5e4ed407d0b18639c83915036dd5c65"
+        },
+        {
+          "path": "MongeAmpere/Statements/InteriorW2p/HasC2AlphaBound.lean",
+          "sha256": "d6da279d3b8be1f9e6220d35ea967dbfc663ab4e37ac104115cf21630c57a61e"
+        },
+        {
+          "path": "MongeAmpere/Statements/InteriorW2p/HasW2qBound.lean",
+          "sha256": "1427131749f8661a4785809b2a58471b021fe81193afb49c9f831301e93a02da"
+        },
+        {
+          "path": "MongeAmpere/Statements/InteriorW2p/HasWeakDerivOn.lean",
+          "sha256": "1b76ff7592a826267aca1011632c0569dfc404799f09c892fe0030418b772dbe"
+        }
+      ],
+      "state": "SEALED",
+      "implementation": {
+        "module": "MongeAmpere.W2p.StrictlyConvexSolution",
+        "export": "MongeAmpere.Proofs.exists_hasW2qBound_and_hasC2AlphaBound_of_strictConvexAt"
+      },
+      "prefix_sha256": "bd9d7c6a911bfecc91e78b05a56c0bc1958ab7210b7add494de2ff3d955990a9",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      },
+      "abi_sha256": "4f412197537625cc4b0f33d097fd26643d35f8885c67871505533b23a9fa10b3"
+    },
+    {
+      "id": "w2p_thm_4_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-09",
+        "approval_ref": "author-approval:w2p-declarations-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990w2p-r1",
+        "range": "w2p:thm:4"
+      },
+      "contract": {
+        "id": "w2p:thm:4",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/InteriorW2p/ExistsHasW2qBoundAndHasC2AlphaBoundOfIsViscosityGaussCurvature.lean",
+      "export": "MongeAmpere.exists_hasW2qBound_and_hasC2AlphaBound_of_isViscosityGaussCurvature",
+      "split_policy": {
+        "source_group": "w2p:thm:4",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:w2p-declarations-v1"
+      },
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Statements/InteriorW2p/HasC2AlphaBound.lean",
+          "sha256": "d6da279d3b8be1f9e6220d35ea967dbfc663ab4e37ac104115cf21630c57a61e"
+        },
+        {
+          "path": "MongeAmpere/Statements/InteriorW2p/HasW2qBound.lean",
+          "sha256": "1427131749f8661a4785809b2a58471b021fe81193afb49c9f831301e93a02da"
+        },
+        {
+          "path": "MongeAmpere/Statements/InteriorW2p/HasWeakDerivOn.lean",
+          "sha256": "1b76ff7592a826267aca1011632c0569dfc404799f09c892fe0030418b772dbe"
+        },
+        {
+          "path": "MongeAmpere/Statements/InteriorW2p/IsViscosityGaussCurvature.lean",
+          "sha256": "fa605717d5db50b2ea7080da2206675235d1cdbd5bedf8df3e95b9fa5df1686e"
+        }
+      ],
+      "state": "SEALED",
+      "implementation": {
+        "module": "MongeAmpere.W2p.GaussCurvature.Regularity",
+        "export": "MongeAmpere.Proofs.exists_hasW2qBound_and_hasC2AlphaBound_of_isViscosityGaussCurvature"
+      },
+      "prefix_sha256": "0dcbc08a5dda2d0c2d8fb2125aae1074780219cfc5fa61efe9d20075399a5874",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      },
+      "abi_sha256": "b592363d1c0bdaa98d1d5ceed067239e544b09cb43a985288faa1dfea3024915"
+    },
+    {
+      "id": "w2p_thm_5_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-09",
+        "approval_ref": "author-approval:w2p-declarations-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990w2p-r1",
+        "range": "w2p:thm:5"
+      },
+      "contract": {
+        "id": "w2p:thm:5",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/InteriorW2p/ExistsHasW2qBoundAndHasC2AlphaBoundOfC1AlphaBoundaryData.lean",
+      "export": "MongeAmpere.exists_hasW2qBound_and_hasC2AlphaBound_of_c1Alpha_boundary_data",
+      "split_policy": {
+        "source_group": "w2p:thm:5",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:w2p-declarations-v1"
+      },
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Statements/StrictConvexity/HasC1AlphaBoundary.lean",
+          "sha256": "4229a633ceba281e71f6302b7657fa2236d8600642cb8f523d63dd3bb414b6df"
+        },
+        {
+          "path": "MongeAmpere/Statements/StrictConvexity/IsC1Alpha.lean",
+          "sha256": "468dbf05d14073f159a1316c104bed100367072ae0a0e9d45f9b3ac6aa92b8be"
+        },
+        {
+          "path": "MongeAmpere/Statements/InteriorW2p/DetHessianGEFun.lean",
+          "sha256": "dd76a2b31eb01651cf81bc21489c783eecfd22e356f8c262d2d220a53b724338"
+        },
+        {
+          "path": "MongeAmpere/Statements/InteriorW2p/DetHessianLEFun.lean",
+          "sha256": "cd7cccc323cabf25836f5462602dd080f5e4ed407d0b18639c83915036dd5c65"
+        },
+        {
+          "path": "MongeAmpere/Statements/InteriorW2p/HasC2AlphaBound.lean",
+          "sha256": "d6da279d3b8be1f9e6220d35ea967dbfc663ab4e37ac104115cf21630c57a61e"
+        },
+        {
+          "path": "MongeAmpere/Statements/InteriorW2p/HasW2qBound.lean",
+          "sha256": "1427131749f8661a4785809b2a58471b021fe81193afb49c9f831301e93a02da"
+        },
+        {
+          "path": "MongeAmpere/Statements/InteriorW2p/HasWeakDerivOn.lean",
+          "sha256": "1b76ff7592a826267aca1011632c0569dfc404799f09c892fe0030418b772dbe"
+        }
+      ],
+      "state": "SEALED",
+      "implementation": {
+        "module": "MongeAmpere.W2p.C1AlphaBoundaryData",
+        "export": "MongeAmpere.Proofs.exists_hasW2qBound_and_hasC2AlphaBound_of_c1Alpha_boundary_data"
+      },
+      "prefix_sha256": "c4b0be86dee803f93fafb54bd547c876b0d42e967ce44ce747ff2a412ea732af",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      },
+      "abi_sha256": "a38060d0f5edf1f6dc3f96f982a54adf9828ae0e8fd1bf5d4cc00bc3d372438c"
+    },
+    {
+      "id": "w2p_F3_lipschitz_area_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-09",
+        "approval_ref": "author-approval:w2p-declarations-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990w2p-r1",
+        "range": "w2p:F:area.lipschitz"
+      },
+      "contract": {
+        "id": "w2p:F:area.lipschitz",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/Classical/NullMeasurableSetImageAndVolumeImageLeOfLipschitzWith.lean",
+      "export": "MongeAmpere.nullMeasurableSet_image_and_volume_image_le_of_lipschitzWith",
+      "split_policy": {
+        "source_group": "w2p:F:area",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:w2p-declarations-v1"
+      },
+      "definition_closure": [],
+      "state": "SEALED",
+      "implementation": {
+        "module": "MongeAmpere.AlexandrovMeasure.LipschitzImage",
+        "export": "MongeAmpere.Proofs.nullMeasurableSet_image_and_volume_image_le_of_lipschitzWith"
+      },
+      "prefix_sha256": "d4f2fa08031f25abc5bb54b822a7de1784545a4f0c1402a60edf7001ba5e625c",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      },
+      "abi_sha256": "e8a025b0a5dd964f9b68c0dd1c17ddb413e93deedf76f19ebb9897aa487d9743"
+    },
+    {
+      "id": "w2p_F7_cns_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-09",
+        "approval_ref": "author-approval:w2p-declarations-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990w2p-r1",
+        "range": "w2p:F:cns"
+      },
+      "contract": {
+        "id": "w2p:F:cns",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/Classical/ExistsUniqueSmoothDirichlet.lean",
+      "export": "MongeAmpere.existsUnique_smooth_dirichlet",
+      "split_policy": {
+        "source_group": "w2p:F:cns",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:w2p-declarations-v1"
+      },
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Statements/InteriorW2p/IsSmoothUniformlyConvexDomain.lean",
+          "sha256": "ccc879c3fc6491c01e97393169e3921e88c63456c68b6bcfe4f9c2f8509698b2"
+        }
+      ],
+      "state": "SEALED",
+      "implementation": {
+        "module": "MongeAmpere.Dirichlet.Smooth.ExistsUnique",
+        "export": "MongeAmpere.Proofs.existsUnique_smooth_dirichlet"
+      },
+      "prefix_sha256": "016157924703c68c1d5415e4f35bf9fac9c49c76dafb8ab1b0a721db68511b35",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      },
+      "abi_sha256": "584e6d082fc677e2043f99cd74faeb254ec3560cc754069b0cafa3621395ca4d"
+    },
+    {
+      "id": "w2p_F8a_pogorelov_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-09",
+        "approval_ref": "author-approval:w2p-declarations-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990w2p-r1",
+        "range": "w2p:F:pogorelov"
+      },
+      "contract": {
+        "id": "w2p:F:pogorelov",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/Classical/ExistsAbsMulNormHessianLe.lean",
+      "export": "MongeAmpere.exists_abs_mul_norm_hessian_le",
+      "split_policy": {
+        "source_group": "w2p:F:pogorelov",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:w2p-declarations-v1"
+      },
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Statements/InteriorW2p/IsSmoothUniformlyConvexDomain.lean",
+          "sha256": "ccc879c3fc6491c01e97393169e3921e88c63456c68b6bcfe4f9c2f8509698b2"
+        }
+      ],
+      "state": "SEALED",
+      "implementation": {
+        "module": "MongeAmpere.Pogorelov.InteriorHessianBound",
+        "export": "MongeAmpere.Proofs.exists_abs_mul_norm_hessian_le"
+      },
+      "prefix_sha256": "f21f55dab553638e227898dc8fc2b11e680517b05f1740a4b4a24004032d4d6a",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      },
+      "abi_sha256": "30a35bb709f3bd2693083d08794f1f508cb8f276ad27bc2480383283bf198f3b"
+    },
+    {
+      "id": "w2p_F8b_evans_krylov_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-09",
+        "approval_ref": "author-approval:w2p-declarations-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990w2p-r1",
+        "range": "w2p:F:evanskrylov"
+      },
+      "contract": {
+        "id": "w2p:F:evanskrylov",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/Classical/ExistsHolderHessianOfConcaveElliptic.lean",
+      "export": "MongeAmpere.exists_holder_hessian_of_concave_elliptic",
+      "split_policy": {
+        "source_group": "w2p:F:evanskrylov",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:w2p-declarations-v1"
+      },
+      "definition_closure": [],
+      "state": "SEALED",
+      "implementation": {
+        "module": "MongeAmpere.Elliptic.EvansKrylov.HolderHessian",
+        "export": "MongeAmpere.Proofs.exists_holder_hessian_of_concave_elliptic"
+      },
+      "prefix_sha256": "cd5a8068bdea866b873c1631462bb9cabd484c2b53cf5130a9193273e70bc941",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      },
+      "abi_sha256": "2187e5c45b99e69b8dfa55b0ded2be619045998fba28a136cef48c9a653139da"
+    },
+    {
+      "id": "w2p_F8c_alexandrov_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-09",
+        "approval_ref": "author-approval:w2p-declarations-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990w2p-r1",
+        "range": "w2p:F:alexandrov"
+      },
+      "contract": {
+        "id": "w2p:F:alexandrov",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/Classical/ExistsUniqueAlexandrovDirichlet.lean",
+      "export": "MongeAmpere.existsUnique_alexandrov_dirichlet",
+      "split_policy": {
+        "source_group": "w2p:F:alexandrov",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:w2p-declarations-v1"
+      },
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Statements/InteriorC1Alpha/IsAlexandrovMeasure.lean",
+          "sha256": "f644beda2754ca9049486201a1bacc3d22de3fcddac72ef0f9f545a0fb812be0"
+        },
+        {
+          "path": "MongeAmpere/Statements/InteriorC1Alpha/SubgradientImage.lean",
+          "sha256": "e23f33d30682d28fcda9b2fc8e20045a4617a6f0708c3dfcd6c0223ea0e7d3ac"
+        }
+      ],
+      "state": "SEALED",
+      "implementation": {
+        "module": "MongeAmpere.Dirichlet.Alexandrov.ExistsUnique",
+        "export": "MongeAmpere.Proofs.existsUnique_alexandrov_dirichlet"
+      },
+      "prefix_sha256": "750dc3f2319a6014fae195ba57631d8210740f5ecae3a2a364bd3034f26596e4",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      },
+      "abi_sha256": "33292ddf66b674a904f778c550d837ea4618805219e68db07676147641d4022c"
+    },
+    {
+      "id": "w2p_F9_schauder_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-09",
+        "approval_ref": "author-approval:w2p-declarations-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990w2p-r1",
+        "range": "w2p:F:schauder"
+      },
+      "contract": {
+        "id": "w2p:F:schauder",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/Classical/ExistsHasC2AlphaBoundOfNondivergence.lean",
+      "export": "MongeAmpere.exists_hasC2AlphaBound_of_nondivergence",
+      "split_policy": {
+        "source_group": "w2p:F:schauder",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:w2p-declarations-v1"
+      },
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Statements/InteriorW2p/HasC2AlphaBound.lean",
+          "sha256": "d6da279d3b8be1f9e6220d35ea967dbfc663ab4e37ac104115cf21630c57a61e"
+        }
+      ],
+      "state": "SEALED",
+      "implementation": {
+        "module": "MongeAmpere.Elliptic.Schauder.Interior.NondivergenceEstimate",
+        "export": "MongeAmpere.Proofs.exists_hasC2AlphaBound_of_nondivergence"
+      },
+      "prefix_sha256": "87174c347a123f363fea5255df6282e70865c14b85986b2ae7298bd36fb30373",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      },
+      "abi_sha256": "5df7d6b4742f70af59b496422faa3dc6ad65c40bf6a050bfe0cedfa556daeac7"
+    },
+    {
+      "id": "w2p_F11_morrey_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-09",
+        "approval_ref": "author-approval:w2p-declarations-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990w2p-r1",
+        "range": "w2p:F:morrey"
+      },
+      "contract": {
+        "id": "w2p:F:morrey",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/Classical/ExistsHolderWeakGradientOfW2pLoc.lean",
+      "export": "MongeAmpere.exists_holder_weak_gradient_of_w2p_loc",
+      "split_policy": {
+        "source_group": "w2p:F:morrey",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:w2p-declarations-v1"
+      },
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Statements/InteriorW2p/HasW2qBound.lean",
+          "sha256": "1427131749f8661a4785809b2a58471b021fe81193afb49c9f831301e93a02da"
+        },
+        {
+          "path": "MongeAmpere/Statements/InteriorW2p/HasWeakDerivOn.lean",
+          "sha256": "1b76ff7592a826267aca1011632c0569dfc404799f09c892fe0030418b772dbe"
+        }
+      ],
+      "state": "SEALED",
+      "implementation": {
+        "module": "MongeAmpere.Elliptic.Morrey.HolderWeakGradient",
+        "export": "MongeAmpere.Proofs.exists_holder_weak_gradient_of_w2p_loc"
+      },
+      "prefix_sha256": "83c22039d0bd578befdb287e1d0db6939d601667bf97d3cc8f3c643fe50a0295",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      },
+      "abi_sha256": "3679db701167892d6fc55bf52d577d8bf3ebcfb073040a78097cfb335014b6e4"
+    },
+    {
+      "id": "cor_3a_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-09",
+        "approval_ref": "author-approval:w2p-declarations-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990-r1",
+        "range": "cor3:a"
+      },
+      "contract": {
+        "id": "cor3:a",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/StrictConvexity/SupportingHyperplaneInterEqSingletonOfHasGaussCurvatureBetween.lean",
+      "export": "MongeAmpere.supportingHyperplane_inter_eq_singleton_of_hasGaussCurvatureBetween",
+      "split_policy": {
+        "source_group": "cor:3",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "author-approval:w2p-declarations-v1"
+      },
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Statements/StrictConvexity/HasGaussCurvatureBetween.lean",
+          "sha256": "fd9d60e38b75ece4522b4499cddb9221760e174589eda870c48739f263ecacab"
+        }
+      ],
+      "state": "SEALED",
+      "implementation": {
+        "module": "MongeAmpere.StrictConvexity.GaussCurvature.StrictlyConvexSurface",
+        "export": "MongeAmpere.Proofs.supportingHyperplane_inter_eq_singleton_of_hasGaussCurvatureBetween"
+      },
+      "prefix_sha256": "6e9eeed826d64c213f37d7b2285622963d0acccaad8288800e19c6d1ccd3a704",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      },
+      "abi_sha256": "dbac1ddc400d83197500a98e14194f5010641df1e3026db4587905b584b94733"
+    },
+    {
+      "id": "cor_3b_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-09",
+        "approval_ref": "author-approval:w2p-declarations-v1",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "caffarelli1990-r1",
+        "range": "cor3:b"
+      },
+      "contract": {
+        "id": "cor3:b",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/StrictConvexity/ExistsForallDiamCapLeOfHasGaussCurvatureBetween.lean",
+      "export": "MongeAmpere.exists_forall_diam_cap_le_of_hasGaussCurvatureBetween",
+      "split_policy": {
+        "source_group": "cor:3",
+        "mode": "INDEPENDENT_BY_AUTHOR",
+        "ruling_ref": "author-approval:w2p-declarations-v1"
+      },
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Statements/StrictConvexity/HasGaussCurvatureBetween.lean",
+          "sha256": "fd9d60e38b75ece4522b4499cddb9221760e174589eda870c48739f263ecacab"
+        }
+      ],
+      "state": "SEALED",
+      "implementation": {
+        "module": "MongeAmpere.StrictConvexity.GaussCurvature.UniformCapDiameter",
+        "export": "MongeAmpere.Proofs.exists_forall_diam_cap_le_of_hasGaussCurvatureBetween"
+      },
+      "prefix_sha256": "c15d37711a01b290aa72a064cdd63a43068685bb1c482f49474e235758572bef",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      },
+      "abi_sha256": "fc952e2f0433f5edbb03713ccc028f97be89107332c24370b37553ce84e83ef1"
+    },
+    {
+      "id": "hessianMatrix_v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-14",
+        "approval_ref": "author-approval:R-2026-12-14",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "cited-results-r1",
+        "range": "D^2u"
+      },
+      "contract": {
+        "id": "cited.hessianMatrix",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Defs/HessianMatrix.lean",
+      "export": "MongeAmpere.hessianMatrix",
+      "split_policy": {
+        "source_group": "cited.hessian",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:R-2026-12-14"
+      },
+      "abi_sha256": "ec85d7119b0189c4694e097e31eadb6e0d1b572b640167330f4e7c30daa0609d",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "fc99ecedb5dcfcfe6db6c180a66d0eff76e0945735a8eb3246f6de64df5bcd80"
+    },
+    {
+      "id": "IsUniformlyConvexDomain_v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-14",
+        "approval_ref": "author-approval:R-2026-12-14",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "cited-results-r1",
+        "range": "bounded uniformly convex C^{k,alpha} domain"
+      },
+      "contract": {
+        "id": "cited.IsUniformlyConvexDomain",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Defs/IsUniformlyConvexDomain.lean",
+      "export": "MongeAmpere.IsUniformlyConvexDomain",
+      "split_policy": {
+        "source_group": "cited.domain",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:R-2026-12-14"
+      },
+      "abi_sha256": "40e395dcc96193032a9bea5c58be867dd2c93167dee4e6ad7a94204371e7fc38",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "02054a910886f2f2d910a65eead117e38d9f123fa8b86888ec9be71152ac7b04"
+    },
+    {
+      "id": "IsConvexDirichletSolution_v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-14",
+        "approval_ref": "author-approval:R-2026-12-14",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "cited-results-r1",
+        "range": "convex classical solution of det D^2u = f, u = 0 on the boundary"
+      },
+      "contract": {
+        "id": "cited.IsConvexDirichletSolution",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Defs/IsConvexDirichletSolution.lean",
+      "export": "MongeAmpere.IsConvexDirichletSolution",
+      "split_policy": {
+        "source_group": "cited.IsConvexDirichletSolution",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:R-2026-12-14"
+      },
+      "abi_sha256": "34a14c38e74ff281650d07963932be5e7cf6a12ccd6bc443e5a4fa2eb4db61d0",
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Defs/HessianMatrix.lean",
+          "sha256": "fc99ecedb5dcfcfe6db6c180a66d0eff76e0945735a8eb3246f6de64df5bcd80"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "2fc6d12aa48d9f524086f60c3a77e2646dcea47c2070373a747e2f5a3cecf0f6"
+    },
+    {
+      "id": "HolderNormLE_v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-14",
+        "approval_ref": "author-approval:R-2026-12-14c",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "cited-results-r1",
+        "range": "C^{k,alpha} norm bound"
+      },
+      "contract": {
+        "id": "cited.HolderNormLE",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Defs/HolderNormLE.lean",
+      "export": "MongeAmpere.HolderNormLE",
+      "split_policy": {
+        "source_group": "cited.HolderNormLE",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:R-2026-12-14c"
+      },
+      "abi_sha256": "49e11d0cab2517726f87c514c44289b5505ef0dad41719a4f9b0a8c489682017",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "9f4b4cd8a63dc364e8c0d694895e334ea11c44482ceb73d1b2962bb26fb8f11a"
+    },
+    {
+      "id": "IsLocallyHolderOn_v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-14",
+        "approval_ref": "author-approval:R-2026-12-14c",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "cited-results-r1",
+        "range": "C^alpha(U) of Gilbarg-Trudinger 4.1, used by the GT inputs"
+      },
+      "contract": {
+        "id": "cited.IsLocallyHolderOn",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Defs/IsLocallyHolderOn.lean",
+      "export": "MongeAmpere.IsLocallyHolderOn",
+      "split_policy": {
+        "source_group": "cited.IsLocallyHolderOn",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:R-2026-12-14c"
+      },
+      "abi_sha256": "b191f9b90e177cd4aa6080a2b4a0d94b0672040232ce9629bc6425d66929b0db",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "07fafbf133fa5452a2e0b1c572892aa2f915928f1436328d72d63e852c0bdc30"
+    },
+    {
+      "id": "IsTestFunctionOn_v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-14",
+        "approval_ref": "author-approval:R-2026-12-14c",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "cited-results-r1",
+        "range": "C_c^infty(U)"
+      },
+      "contract": {
+        "id": "cited.IsTestFunctionOn",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Defs/IsTestFunctionOn.lean",
+      "export": "MongeAmpere.IsTestFunctionOn",
+      "split_policy": {
+        "source_group": "cited.IsTestFunctionOn",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:R-2026-12-14c"
+      },
+      "abi_sha256": "d4626ceed023ef0a6379f07fd22200a9d77415b0e597b1f4f64362c28853a388",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "c7469af416415aeafa65de04726d93b09fbf4d29c8cbaf244920449a83adb2c7"
+    },
+    {
+      "id": "HasWeakGradientOn_v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-14",
+        "approval_ref": "author-approval:R-2026-12-14c",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "cited-results-r1",
+        "range": "weak gradient"
+      },
+      "contract": {
+        "id": "cited.HasWeakGradientOn",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Defs/HasWeakGradientOn.lean",
+      "export": "MongeAmpere.HasWeakGradientOn",
+      "split_policy": {
+        "source_group": "cited.HasWeakGradientOn",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:R-2026-12-14c"
+      },
+      "abi_sha256": "0ba9ab2430960e69693cf26e1caf4ea746598b31431c81f6c1243c8aa7588487",
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Defs/IsTestFunctionOn.lean",
+          "sha256": "c7469af416415aeafa65de04726d93b09fbf4d29c8cbaf244920449a83adb2c7"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "5aa780fc5891a09921c6579dc4155b0803dda59b4c374a02a593547183f7fdf3"
+    },
+    {
+      "id": "MemW1pLoc_v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-14",
+        "approval_ref": "author-approval:R-2026-12-14c",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "cited-results-r1",
+        "range": "W^{1,p}_loc(U)"
+      },
+      "contract": {
+        "id": "cited.MemW1pLoc",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Defs/MemW1pLoc.lean",
+      "export": "MongeAmpere.MemW1pLoc",
+      "split_policy": {
+        "source_group": "cited.MemW1pLoc",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:R-2026-12-14c"
+      },
+      "abi_sha256": "3e0ea0f233cffac20b9cf11e5f8561171b07670af4ebad9ef95bfbc7d2a2844a",
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Defs/HasWeakGradientOn.lean",
+          "sha256": "5aa780fc5891a09921c6579dc4155b0803dda59b4c374a02a593547183f7fdf3"
+        },
+        {
+          "path": "MongeAmpere/Defs/IsTestFunctionOn.lean",
+          "sha256": "c7469af416415aeafa65de04726d93b09fbf4d29c8cbaf244920449a83adb2c7"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "745402258d43bf9363e27cd23e0aba71902016e70e176c9a5e0871c20e3affe9"
+    },
+    {
+      "id": "MemW1p_v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-14",
+        "approval_ref": "author-approval:R-2026-12-14c",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "cited-results-r1",
+        "range": "W^{1,p}(U)"
+      },
+      "contract": {
+        "id": "cited.MemW1p",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Defs/MemW1p.lean",
+      "export": "MongeAmpere.MemW1p",
+      "split_policy": {
+        "source_group": "cited.MemW1p",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:R-2026-12-14c"
+      },
+      "abi_sha256": "79f1b8115a828237a5e48f2ee3fa212eec5817f0f54fa99db267d1dfc5b194bf",
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Defs/HasWeakGradientOn.lean",
+          "sha256": "5aa780fc5891a09921c6579dc4155b0803dda59b4c374a02a593547183f7fdf3"
+        },
+        {
+          "path": "MongeAmpere/Defs/IsTestFunctionOn.lean",
+          "sha256": "c7469af416415aeafa65de04726d93b09fbf4d29c8cbaf244920449a83adb2c7"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "e19a6eed77a2d0ba8c02c791c12ec4a79bd5ea69b1012e6084169a09ce5509dd"
+    },
+    {
+      "id": "IsWeakDivSolution_v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-14",
+        "approval_ref": "author-approval:R-2026-12-14c",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "cited-results-r1",
+        "range": "weak divergence-form solution"
+      },
+      "contract": {
+        "id": "cited.IsWeakDivSolution",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Defs/IsWeakDivSolution.lean",
+      "export": "MongeAmpere.IsWeakDivSolution",
+      "split_policy": {
+        "source_group": "cited.IsWeakDivSolution",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:R-2026-12-14c"
+      },
+      "abi_sha256": "138b8022d06003ab96a117aacfbcd754e15ece18da91b0649c78cdf874004d5a",
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Defs/HasWeakGradientOn.lean",
+          "sha256": "5aa780fc5891a09921c6579dc4155b0803dda59b4c374a02a593547183f7fdf3"
+        },
+        {
+          "path": "MongeAmpere/Defs/IsTestFunctionOn.lean",
+          "sha256": "c7469af416415aeafa65de04726d93b09fbf4d29c8cbaf244920449a83adb2c7"
+        },
+        {
+          "path": "MongeAmpere/Defs/MemW1pLoc.lean",
+          "sha256": "745402258d43bf9363e27cd23e0aba71902016e70e176c9a5e0871c20e3affe9"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "f0e4979f242f02026f35652b63c357c4ed05096de541c8543108fd796cf56372"
+    },
+    {
+      "id": "subdifferential_v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-14",
+        "approval_ref": "author-approval:R-2026-12-14c",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "cited-results-r1",
+        "range": "Figalli Def. 2.1 (used with the Aleksandrov inputs)"
+      },
+      "contract": {
+        "id": "cited.subdifferential",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Defs/Subdifferential.lean",
+      "export": "MongeAmpere.subdifferential",
+      "split_policy": {
+        "source_group": "cited.subdifferential",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:R-2026-12-14c"
+      },
+      "abi_sha256": "0cd0afb333bbb3a36fecea490872aef5179b8968ed16cdbea1d392fb680d23e7",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "fd8320b0a0070f031d7742338e466094e7c53d494cb57afdf237abfed95f605e"
+    },
+    {
+      "id": "subdifferentialImage_v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-14",
+        "approval_ref": "author-approval:R-2026-12-14c",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "cited-results-r1",
+        "range": "Figalli Def. 2.1 (image of a set)"
+      },
+      "contract": {
+        "id": "cited.subdifferentialImage",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Defs/SubdifferentialImage.lean",
+      "export": "MongeAmpere.subdifferentialImage",
+      "split_policy": {
+        "source_group": "cited.subdifferentialImage",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:R-2026-12-14c"
+      },
+      "abi_sha256": "b43061c69fdef2e156d0529294910f81aa890e408ed18a18e637d2bab481cf50",
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Defs/Subdifferential.lean",
+          "sha256": "fd8320b0a0070f031d7742338e466094e7c53d494cb57afdf237abfed95f605e"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "3c9c4f607da3223281800380e0866d3a792e2bcf3630494cf97e8e8ebc9e01cf"
+    },
+    {
+      "id": "IsMongeAmpereMeasure_v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-14",
+        "approval_ref": "author-approval:R-2026-12-14c",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "cited-results-r1",
+        "range": "Figalli Def. 2.4 (Aleksandrov solutions)"
+      },
+      "contract": {
+        "id": "cited.IsMongeAmpereMeasure",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Defs/IsMongeAmpereMeasure.lean",
+      "export": "MongeAmpere.IsMongeAmpereMeasure",
+      "split_policy": {
+        "source_group": "cited.IsMongeAmpereMeasure",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:R-2026-12-14c"
+      },
+      "abi_sha256": "975a27de7fba425bebea73af63200473e73b31d73768174f5aad7680c6e7d814",
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Defs/Subdifferential.lean",
+          "sha256": "fd8320b0a0070f031d7742338e466094e7c53d494cb57afdf237abfed95f605e"
+        },
+        {
+          "path": "MongeAmpere/Defs/SubdifferentialImage.lean",
+          "sha256": "3c9c4f607da3223281800380e0866d3a792e2bcf3630494cf97e8e8ebc9e01cf"
+        }
+      ],
+      "state": "SEALED",
+      "full_file_sha256": "dc01d34729afd6dbd63bcf1319e2c6522a26efab2d6b450adcd0b1804c5fb1d0"
+    },
+    {
+      "id": "mongeAmpereSection_v1",
+      "kind": "definition",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-14",
+        "approval_ref": "author-approval:R-2026-12-14c",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "cited-results-r1",
+        "range": "sections of a convex function"
+      },
+      "contract": {
+        "id": "cited.mongeAmpereSection",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Defs/MongeAmpereSection.lean",
+      "export": "MongeAmpere.mongeAmpereSection",
+      "split_policy": {
+        "source_group": "cited.mongeAmpereSection",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:R-2026-12-14c"
+      },
+      "abi_sha256": "8e66af80ac1d94a2e00ec772be722918c7931c60887c7a114ecd355809f7cbc7",
+      "definition_closure": [],
+      "state": "SEALED",
+      "full_file_sha256": "17a120bdbf9d34c7e6dac50cb86b698bded9c4b3313d1d3864fd1846891b36c4"
+    },
+    {
+      "id": "savin_thm_1_3_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-14",
+        "approval_ref": "author-approval:R-2026-12-14c",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "cited-results-r1",
+        "range": "Savin, Theorem 1.3"
+      },
+      "contract": {
+        "id": "cited.savin_thm_1_3",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/Cited/ExistsHolderNormLETwoOfIsConvexDirichletSolution.lean",
+      "export": "MongeAmpere.exists_holderNormLE_two_of_isConvexDirichletSolution",
+      "implementation": {
+        "module": "MongeAmpere.Statements.Cited.Proofs.ExistsHolderNormLETwoOfIsConvexDirichletSolution",
+        "export": "MongeAmpere.Proofs.exists_holderNormLE_two_of_isConvexDirichletSolution"
+      },
+      "split_policy": {
+        "source_group": "Savin, Theorem 1.3",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:R-2026-12-14c"
+      },
+      "abi_sha256": "dbc223c6223d2eeb5cad65baee0c3ae7ebb7222856985b32a373192b9968d8d6",
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Defs/HessianMatrix.lean",
+          "sha256": "fc99ecedb5dcfcfe6db6c180a66d0eff76e0945735a8eb3246f6de64df5bcd80"
+        },
+        {
+          "path": "MongeAmpere/Defs/HolderNormLE.lean",
+          "sha256": "9f4b4cd8a63dc364e8c0d694895e334ea11c44482ceb73d1b2962bb26fb8f11a"
+        },
+        {
+          "path": "MongeAmpere/Defs/IsConvexDirichletSolution.lean",
+          "sha256": "2fc6d12aa48d9f524086f60c3a77e2646dcea47c2070373a747e2f5a3cecf0f6"
+        },
+        {
+          "path": "MongeAmpere/Defs/IsUniformlyConvexDomain.lean",
+          "sha256": "02054a910886f2f2d910a65eead117e38d9f123fa8b86888ec9be71152ac7b04"
+        }
+      ],
+      "state": "SEALED",
+      "prefix_sha256": "4e4b1a6b03aae40fc7a0d7ccd5cf0a6c2312b16cdc5a00cba7595e4a9b17a6a6",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "trudinger_wang_thm_1_1_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-14",
+        "approval_ref": "author-approval:R-2026-12-14c",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "cited-results-r1",
+        "range": "Trudinger-Wang, Theorem 1.1"
+      },
+      "contract": {
+        "id": "cited.trudinger_wang_thm_1_1",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/Cited/ExistsHolderNormLETwoOfContDiffOnBoundaryData.lean",
+      "export": "MongeAmpere.exists_holderNormLE_two_of_contDiffOn_boundaryData",
+      "implementation": {
+        "module": "MongeAmpere.Statements.Cited.Proofs.ExistsHolderNormLETwoOfContDiffOnBoundaryData",
+        "export": "MongeAmpere.Proofs.exists_holderNormLE_two_of_contDiffOn_boundaryData"
+      },
+      "split_policy": {
+        "source_group": "Trudinger-Wang, Theorem 1.1",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:R-2026-12-14c"
+      },
+      "abi_sha256": "95de0549ea1a4c17eca8ef7d8937fafa17b951ccc9998471893673f04d41ea6e",
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Defs/HessianMatrix.lean",
+          "sha256": "fc99ecedb5dcfcfe6db6c180a66d0eff76e0945735a8eb3246f6de64df5bcd80"
+        },
+        {
+          "path": "MongeAmpere/Defs/HolderNormLE.lean",
+          "sha256": "9f4b4cd8a63dc364e8c0d694895e334ea11c44482ceb73d1b2962bb26fb8f11a"
+        },
+        {
+          "path": "MongeAmpere/Defs/IsUniformlyConvexDomain.lean",
+          "sha256": "02054a910886f2f2d910a65eead117e38d9f123fa8b86888ec9be71152ac7b04"
+        }
+      ],
+      "state": "SEALED",
+      "prefix_sha256": "2b5102836e66d73963cba07d30fd48e6eda82dbe14129176a0bca77d8bebfacd",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "figalli_thm_2_8_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-14",
+        "approval_ref": "author-approval:R-2026-12-14c",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "cited-results-r1",
+        "range": "Figalli, Theorem 2.8"
+      },
+      "contract": {
+        "id": "cited.figalli_thm_2_8",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/Cited/ExistsAbsPowLeVolumeSubdifferentialImage.lean",
+      "export": "MongeAmpere.exists_abs_pow_le_volume_subdifferentialImage",
+      "implementation": {
+        "module": "MongeAmpere.Statements.Cited.Proofs.ExistsAbsPowLeVolumeSubdifferentialImage",
+        "export": "MongeAmpere.Proofs.exists_abs_pow_le_volume_subdifferentialImage"
+      },
+      "split_policy": {
+        "source_group": "Figalli, Theorem 2.8",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:R-2026-12-14c"
+      },
+      "abi_sha256": "291afaa3798507060ff5a9a4aec86e2ccc781059177d0e591d76e9a14ed0709d",
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Defs/Subdifferential.lean",
+          "sha256": "fd8320b0a0070f031d7742338e466094e7c53d494cb57afdf237abfed95f605e"
+        },
+        {
+          "path": "MongeAmpere/Defs/SubdifferentialImage.lean",
+          "sha256": "3c9c4f607da3223281800380e0866d3a792e2bcf3630494cf97e8e8ebc9e01cf"
+        }
+      ],
+      "state": "SEALED",
+      "prefix_sha256": "eca79ad24ec60310cda836c63af64dd103fdb6533fbd43bc157e446b4d77c2c9",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "figalli_thm_2_13_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-14",
+        "approval_ref": "author-approval:R-2026-12-14c",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "cited-results-r1",
+        "range": "Figalli, Theorem 2.13"
+      },
+      "contract": {
+        "id": "cited.figalli_thm_2_13",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/Cited/ExistsUniqueDirichletIsMongeAmpereMeasure.lean",
+      "export": "MongeAmpere.existsUnique_dirichlet_isMongeAmpereMeasure",
+      "implementation": {
+        "module": "MongeAmpere.Statements.Cited.Proofs.ExistsUniqueDirichletIsMongeAmpereMeasure",
+        "export": "MongeAmpere.Proofs.existsUnique_dirichlet_isMongeAmpereMeasure"
+      },
+      "split_policy": {
+        "source_group": "Figalli, Theorem 2.13",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:R-2026-12-14c"
+      },
+      "abi_sha256": "6023e7dbf47b68e011f02ac2bf47cf514366be1a1ed55c313d25287516d1a533",
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Defs/IsMongeAmpereMeasure.lean",
+          "sha256": "dc01d34729afd6dbd63bcf1319e2c6522a26efab2d6b450adcd0b1804c5fb1d0"
+        },
+        {
+          "path": "MongeAmpere/Defs/Subdifferential.lean",
+          "sha256": "fd8320b0a0070f031d7742338e466094e7c53d494cb57afdf237abfed95f605e"
+        },
+        {
+          "path": "MongeAmpere/Defs/SubdifferentialImage.lean",
+          "sha256": "3c9c4f607da3223281800380e0866d3a792e2bcf3630494cf97e8e8ebc9e01cf"
+        }
+      ],
+      "state": "SEALED",
+      "prefix_sha256": "b5cc3ccf32d1234140067b812548bc070f0736b2116fb26f3b67487c9cb7300c",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "figalli_thm_4_10_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-14",
+        "approval_ref": "author-approval:R-2026-12-14c",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "cited-results-r1",
+        "range": "Figalli, Theorem 4.10"
+      },
+      "contract": {
+        "id": "cited.figalli_thm_4_10",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/Cited/ContactSetEqSingletonOrExposedPointsEqEmpty.lean",
+      "export": "MongeAmpere.contactSet_eq_singleton_or_exposedPoints_eq_empty",
+      "implementation": {
+        "module": "MongeAmpere.Statements.Cited.Proofs.ContactSetEqSingletonOrExposedPointsEqEmpty",
+        "export": "MongeAmpere.Proofs.contactSet_eq_singleton_or_exposedPoints_eq_empty"
+      },
+      "split_policy": {
+        "source_group": "Figalli, Theorem 4.10",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:R-2026-12-14c"
+      },
+      "abi_sha256": "0ab51fc2c1bd40b35a9b121a2fc9c91541e392bde06fecc3ab5fa441f907857d",
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Defs/Subdifferential.lean",
+          "sha256": "fd8320b0a0070f031d7742338e466094e7c53d494cb57afdf237abfed95f605e"
+        },
+        {
+          "path": "MongeAmpere/Defs/SubdifferentialImage.lean",
+          "sha256": "3c9c4f607da3223281800380e0866d3a792e2bcf3630494cf97e8e8ebc9e01cf"
+        }
+      ],
+      "state": "SEALED",
+      "prefix_sha256": "77e0d45a02326531d6f16a123b780ad3e7a9eb9e5d239a46d9bfa6200bc4a8c8",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "caffarelli_interior_C2alpha_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-14",
+        "approval_ref": "author-approval:R-2026-12-14c",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "cited-results-r1",
+        "range": "Caffarelli 1990 W2p, interior C2alpha estimate"
+      },
+      "contract": {
+        "id": "cited.caffarelli_interior_C2alpha",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/Cited/ExistsInteriorC2AlphaBoundOfIsMongeAmpereMeasure.lean",
+      "export": "MongeAmpere.exists_interior_c2Alpha_bound_of_isMongeAmpereMeasure",
+      "implementation": {
+        "module": "MongeAmpere.Statements.Cited.Proofs.ExistsInteriorC2AlphaBoundOfIsMongeAmpereMeasure",
+        "export": "MongeAmpere.Proofs.exists_interior_c2Alpha_bound_of_isMongeAmpereMeasure"
+      },
+      "split_policy": {
+        "source_group": "Caffarelli 1990 W2p, interior C2alpha estimate",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:R-2026-12-14c"
+      },
+      "abi_sha256": "ec7519cc0b100eb76eef3f1f9cb5266af72a08f0f0d77e63e04f324375800268",
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Defs/HolderNormLE.lean",
+          "sha256": "9f4b4cd8a63dc364e8c0d694895e334ea11c44482ceb73d1b2962bb26fb8f11a"
+        },
+        {
+          "path": "MongeAmpere/Defs/IsMongeAmpereMeasure.lean",
+          "sha256": "dc01d34729afd6dbd63bcf1319e2c6522a26efab2d6b450adcd0b1804c5fb1d0"
+        },
+        {
+          "path": "MongeAmpere/Defs/Subdifferential.lean",
+          "sha256": "fd8320b0a0070f031d7742338e466094e7c53d494cb57afdf237abfed95f605e"
+        },
+        {
+          "path": "MongeAmpere/Defs/SubdifferentialImage.lean",
+          "sha256": "3c9c4f607da3223281800380e0866d3a792e2bcf3630494cf97e8e8ebc9e01cf"
+        }
+      ],
+      "state": "SEALED",
+      "prefix_sha256": "94144a0e4334ba4ec52b55ea04d54ab0dd5c0dbafe0df06e98f645db735732f1",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "figalli_thm_3_10_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-14",
+        "approval_ref": "author-approval:R-2026-12-14c",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "cited-results-r1",
+        "range": "Figalli, Theorem 3.10"
+      },
+      "contract": {
+        "id": "cited.figalli_thm_3_10",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/Cited/ContDiffOnInftyAndStrictConvexOnOfDetEq.lean",
+      "export": "MongeAmpere.contDiffOn_infty_and_strictConvexOn_of_det_eq",
+      "implementation": {
+        "module": "MongeAmpere.Statements.Cited.Proofs.ContDiffOnInftyAndStrictConvexOnOfDetEq",
+        "export": "MongeAmpere.Proofs.contDiffOn_infty_and_strictConvexOn_of_det_eq"
+      },
+      "split_policy": {
+        "source_group": "Figalli, Theorem 3.10",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:R-2026-12-14c"
+      },
+      "abi_sha256": "782c75cace0da222e353ff169b2edfc72240d2533cd59f31b618ac1fff1364db",
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Defs/HessianMatrix.lean",
+          "sha256": "fc99ecedb5dcfcfe6db6c180a66d0eff76e0945735a8eb3246f6de64df5bcd80"
+        }
+      ],
+      "state": "SEALED",
+      "prefix_sha256": "1862d58588195dc5ef99601947a45ae84a5f761cbd3e35945b950d3bf32ec6f2",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "figalli_lem_4_6_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-14",
+        "approval_ref": "author-approval:R-2026-12-14c",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "cited-results-r1",
+        "range": "Figalli, Lemma 4.6"
+      },
+      "contract": {
+        "id": "cited.figalli_lem_4_6",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/Cited/ExistsVolumeSectionBounds.lean",
+      "export": "MongeAmpere.exists_volume_section_bounds",
+      "implementation": {
+        "module": "MongeAmpere.Statements.Cited.Proofs.ExistsVolumeSectionBounds",
+        "export": "MongeAmpere.Proofs.exists_volume_section_bounds"
+      },
+      "split_policy": {
+        "source_group": "Figalli, Lemma 4.6",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:R-2026-12-14c"
+      },
+      "abi_sha256": "076d1c00b79e52a6d95efa2a784ccfa57487496420878ee3271502c79b0e662c",
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Defs/HessianMatrix.lean",
+          "sha256": "fc99ecedb5dcfcfe6db6c180a66d0eff76e0945735a8eb3246f6de64df5bcd80"
+        },
+        {
+          "path": "MongeAmpere/Defs/MongeAmpereSection.lean",
+          "sha256": "17a120bdbf9d34c7e6dac50cb86b698bded9c4b3313d1d3864fd1846891b36c4"
+        }
+      ],
+      "state": "SEALED",
+      "prefix_sha256": "01a29d184133a1537f1d61308a7c16517c26f1ce17397cff796750a7686f1701",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "figalli_thm_4_20_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-14",
+        "approval_ref": "author-approval:R-2026-12-14c",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "cited-results-r1",
+        "range": "Figalli, Theorem 4.20"
+      },
+      "contract": {
+        "id": "cited.figalli_thm_4_20",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/Cited/ExistsInteriorC1AlphaBound.lean",
+      "export": "MongeAmpere.exists_interior_c1Alpha_bound",
+      "implementation": {
+        "module": "MongeAmpere.Statements.Cited.Proofs.ExistsInteriorC1AlphaBound",
+        "export": "MongeAmpere.Proofs.exists_interior_c1Alpha_bound"
+      },
+      "split_policy": {
+        "source_group": "Figalli, Theorem 4.20",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:R-2026-12-14c"
+      },
+      "abi_sha256": "ab601a36b78a9af1b51a171364e5e71eb566039820adcd4a6b40cad8c89475b3",
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Defs/HessianMatrix.lean",
+          "sha256": "fc99ecedb5dcfcfe6db6c180a66d0eff76e0945735a8eb3246f6de64df5bcd80"
+        }
+      ],
+      "state": "SEALED",
+      "prefix_sha256": "de3214424936ee72f54b8062bbda432a28da84c3fe2009aed25ee329481a3332",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "gutierrez_thm_3_3_8_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-14",
+        "approval_ref": "author-approval:R-2026-12-14c",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "cited-results-r1",
+        "range": "Gutierrez, Theorem 3.3.8"
+      },
+      "contract": {
+        "id": "cited.gutierrez_thm_3_3_8",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/Cited/ExistsSectionHalfSubsetHomothetyImage.lean",
+      "export": "MongeAmpere.exists_section_half_subset_homothety_image",
+      "implementation": {
+        "module": "MongeAmpere.Statements.Cited.Proofs.ExistsSectionHalfSubsetHomothetyImage",
+        "export": "MongeAmpere.Proofs.exists_section_half_subset_homothety_image"
+      },
+      "split_policy": {
+        "source_group": "Gutierrez, Theorem 3.3.8",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:R-2026-12-14c"
+      },
+      "abi_sha256": "58763c85ffd9478ec2a26d5d47e123a5c2767b2a6a56869f2ec2c5161d437d4f",
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Defs/HessianMatrix.lean",
+          "sha256": "fc99ecedb5dcfcfe6db6c180a66d0eff76e0945735a8eb3246f6de64df5bcd80"
+        },
+        {
+          "path": "MongeAmpere/Defs/MongeAmpereSection.lean",
+          "sha256": "17a120bdbf9d34c7e6dac50cb86b698bded9c4b3313d1d3864fd1846891b36c4"
+        }
+      ],
+      "state": "SEALED",
+      "prefix_sha256": "673cfc13609a9e559d758bc6aeae64e1ab61ad59438d9fc47fdb4dd4be694e95",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "gutierrez_lem_4_1_1_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-14",
+        "approval_ref": "author-approval:R-2026-12-14c",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "cited-results-r1",
+        "range": "Gutierrez, Lemma 4.1.1"
+      },
+      "contract": {
+        "id": "cited.gutierrez_lem_4_1_1",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/Cited/ExistsNegMulHessianLeOfDetEqOne.lean",
+      "export": "MongeAmpere.exists_neg_mul_hessian_le_of_det_eq_one",
+      "implementation": {
+        "module": "MongeAmpere.Statements.Cited.Proofs.ExistsNegMulHessianLeOfDetEqOne",
+        "export": "MongeAmpere.Proofs.exists_neg_mul_hessian_le_of_det_eq_one"
+      },
+      "split_policy": {
+        "source_group": "Gutierrez, Lemma 4.1.1",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:R-2026-12-14c"
+      },
+      "abi_sha256": "b48633c847ef21dbea8fddb5d24a963def4aaab6293e0278a1829cf7ce615e4b",
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Defs/HessianMatrix.lean",
+          "sha256": "fc99ecedb5dcfcfe6db6c180a66d0eff76e0945735a8eb3246f6de64df5bcd80"
+        }
+      ],
+      "state": "SEALED",
+      "prefix_sha256": "145470b3b059dd6f53bbe6dbadd845668fa20b8845286f925ee03176e9c6121f",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "caffarelli_gutierrez_thm_5_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-14",
+        "approval_ref": "author-approval:R-2026-12-14c",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "cited-results-r1",
+        "range": "Caffarelli-Gutierrez, Theorem 5"
+      },
+      "contract": {
+        "id": "cited.caffarelli_gutierrez_thm_5",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/Cited/ExistsHarnackLinearizedMongeAmpere.lean",
+      "export": "MongeAmpere.exists_harnack_linearized_mongeAmpere",
+      "implementation": {
+        "module": "MongeAmpere.Statements.Cited.Proofs.ExistsHarnackLinearizedMongeAmpere",
+        "export": "MongeAmpere.Proofs.exists_harnack_linearized_mongeAmpere"
+      },
+      "split_policy": {
+        "source_group": "Caffarelli-Gutierrez, Theorem 5",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:R-2026-12-14c"
+      },
+      "abi_sha256": "a0990b2d276ec54e7894a93a3f0b54400ef785fb122cfe2a77bd9bd5245fabc2",
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Defs/HessianMatrix.lean",
+          "sha256": "fc99ecedb5dcfcfe6db6c180a66d0eff76e0945735a8eb3246f6de64df5bcd80"
+        },
+        {
+          "path": "MongeAmpere/Defs/MongeAmpereSection.lean",
+          "sha256": "17a120bdbf9d34c7e6dac50cb86b698bded9c4b3313d1d3864fd1846891b36c4"
+        }
+      ],
+      "state": "SEALED",
+      "prefix_sha256": "ad363845fc360de3187280e9a15b1cb550f8786d67a5d50f14ffacf67d6e6b7d",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "gt_sec_17_4_evans_krylov_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-14",
+        "approval_ref": "author-approval:R-2026-12-14c",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "cited-results-r1",
+        "range": "Gilbarg-Trudinger, Section 17.4"
+      },
+      "contract": {
+        "id": "cited.gt_sec_17_4_evans_krylov",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/Cited/ExistsHolderOnWithHessianOfDetEqOne.lean",
+      "export": "MongeAmpere.exists_holderOnWith_hessian_of_det_eq_one",
+      "implementation": {
+        "module": "MongeAmpere.Statements.Cited.Proofs.ExistsHolderOnWithHessianOfDetEqOne",
+        "export": "MongeAmpere.Proofs.exists_holderOnWith_hessian_of_det_eq_one"
+      },
+      "split_policy": {
+        "source_group": "Gilbarg-Trudinger, Section 17.4",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:R-2026-12-14c"
+      },
+      "abi_sha256": "0dc8bb18a2a36a756bf5ea077c2e2ecf720da7537f5d6121e42c4686259d630e",
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Defs/HessianMatrix.lean",
+          "sha256": "fc99ecedb5dcfcfe6db6c180a66d0eff76e0945735a8eb3246f6de64df5bcd80"
+        }
+      ],
+      "state": "SEALED",
+      "prefix_sha256": "78fee5dd71ac39a43a519320eb7502b7ca26e527c7b3b2e6910877657dd18219",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "gt_lem_17_16_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-14",
+        "approval_ref": "author-approval:R-2026-12-14c",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "cited-results-r1",
+        "range": "Gilbarg-Trudinger, Lemma 17.16"
+      },
+      "contract": {
+        "id": "cited.gt_lem_17_16",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/Cited/ContDiffOnInftyOfDetHessianMatrixEqOne.lean",
+      "export": "MongeAmpere.contDiffOn_infty_of_det_hessianMatrix_eq_one",
+      "implementation": {
+        "module": "MongeAmpere.Statements.Cited.Proofs.ContDiffOnInftyOfDetHessianMatrixEqOne",
+        "export": "MongeAmpere.Proofs.contDiffOn_infty_of_det_hessianMatrix_eq_one"
+      },
+      "split_policy": {
+        "source_group": "Gilbarg-Trudinger, Lemma 17.16",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:R-2026-12-14c"
+      },
+      "abi_sha256": "b3fbc00bb70256bff6408da348a5afc53648dbdf12a14dc8161138b30fcc789f",
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Defs/HessianMatrix.lean",
+          "sha256": "fc99ecedb5dcfcfe6db6c180a66d0eff76e0945735a8eb3246f6de64df5bcd80"
+        },
+        {
+          "path": "MongeAmpere/Defs/IsLocallyHolderOn.lean",
+          "sha256": "07fafbf133fa5452a2e0b1c572892aa2f915928f1436328d72d63e852c0bdc30"
+        }
+      ],
+      "state": "SEALED",
+      "prefix_sha256": "900529aca9418e309e8852f1c98fde3898c59cc7dd8b2ef991b5f8c33841c431",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "gt_thm_6_2_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-14",
+        "approval_ref": "author-approval:R-2026-12-14c",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "cited-results-r1",
+        "range": "Gilbarg-Trudinger, Theorem 6.2"
+      },
+      "contract": {
+        "id": "cited.gt_thm_6_2",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/Cited/ExistsHolderNormLETwoInteriorOfElliptic.lean",
+      "export": "MongeAmpere.exists_holderNormLE_two_interior_of_elliptic",
+      "implementation": {
+        "module": "MongeAmpere.Statements.Cited.Proofs.ExistsHolderNormLETwoInteriorOfElliptic",
+        "export": "MongeAmpere.Proofs.exists_holderNormLE_two_interior_of_elliptic"
+      },
+      "split_policy": {
+        "source_group": "Gilbarg-Trudinger, Theorem 6.2",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:R-2026-12-14c"
+      },
+      "abi_sha256": "57a84ec4b6507d9e1005ed722eba9036ba08a437ab6a376134d00996472a0e74",
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Defs/HessianMatrix.lean",
+          "sha256": "fc99ecedb5dcfcfe6db6c180a66d0eff76e0945735a8eb3246f6de64df5bcd80"
+        },
+        {
+          "path": "MongeAmpere/Defs/HolderNormLE.lean",
+          "sha256": "9f4b4cd8a63dc364e8c0d694895e334ea11c44482ceb73d1b2962bb26fb8f11a"
+        },
+        {
+          "path": "MongeAmpere/Defs/IsLocallyHolderOn.lean",
+          "sha256": "07fafbf133fa5452a2e0b1c572892aa2f915928f1436328d72d63e852c0bdc30"
+        }
+      ],
+      "state": "SEALED",
+      "prefix_sha256": "f4da6f598b0fcc52f4494ba661386c2aef23f1287fc9c62c9c2b1eebf245a8b0",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "gt_thm_6_13_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-14",
+        "approval_ref": "author-approval:R-2026-12-14c",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "cited-results-r1",
+        "range": "Gilbarg-Trudinger, Theorem 6.13"
+      },
+      "contract": {
+        "id": "cited.gt_thm_6_13",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/Cited/ExistsUniqueDirichletOfElliptic.lean",
+      "export": "MongeAmpere.existsUnique_dirichlet_of_elliptic",
+      "implementation": {
+        "module": "MongeAmpere.Statements.Cited.Proofs.ExistsUniqueDirichletOfElliptic",
+        "export": "MongeAmpere.Proofs.existsUnique_dirichlet_of_elliptic"
+      },
+      "split_policy": {
+        "source_group": "Gilbarg-Trudinger, Theorem 6.13",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:R-2026-12-14c"
+      },
+      "abi_sha256": "941e927dd54ca1545758301fe4d554cc4be58794023225584bb940ae851dbae0",
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Defs/HessianMatrix.lean",
+          "sha256": "fc99ecedb5dcfcfe6db6c180a66d0eff76e0945735a8eb3246f6de64df5bcd80"
+        },
+        {
+          "path": "MongeAmpere/Defs/IsLocallyHolderOn.lean",
+          "sha256": "07fafbf133fa5452a2e0b1c572892aa2f915928f1436328d72d63e852c0bdc30"
+        }
+      ],
+      "state": "SEALED",
+      "prefix_sha256": "faeb8b2e4689f5af6cf5bbbe9245dba7deb427a83b8b205ea3b193ddfba9671e",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    },
+    {
+      "id": "gt_sec_6_2_boundary_schauder_v1",
+      "kind": "theorem",
+      "author_approval": {
+        "approved_by": "aidan-lau",
+        "approved_at": "2026-12-14",
+        "approval_ref": "author-approval:R-2026-12-14c",
+        "approval_version": "1"
+      },
+      "source": {
+        "revision": "cited-results-r1",
+        "range": "Gilbarg-Trudinger, Section 6.2"
+      },
+      "contract": {
+        "id": "cited.gt_sec_6_2_boundary_schauder",
+        "version": "1"
+      },
+      "path": "MongeAmpere/Statements/Cited/ExistsHolderNormLETwoHalfBallOfElliptic.lean",
+      "export": "MongeAmpere.exists_holderNormLE_two_halfBall_of_elliptic",
+      "implementation": {
+        "module": "MongeAmpere.Statements.Cited.Proofs.ExistsHolderNormLETwoHalfBallOfElliptic",
+        "export": "MongeAmpere.Proofs.exists_holderNormLE_two_halfBall_of_elliptic"
+      },
+      "split_policy": {
+        "source_group": "Gilbarg-Trudinger, Section 6.2",
+        "mode": "NOT_SPLIT",
+        "ruling_ref": "author-approval:R-2026-12-14c"
+      },
+      "abi_sha256": "cb362db0e4efbfbcb2ec17b5d2b43ca70be3c3f34596efd73176689a828e9a34",
+      "definition_closure": [
+        {
+          "path": "MongeAmpere/Defs/HessianMatrix.lean",
+          "sha256": "fc99ecedb5dcfcfe6db6c180a66d0eff76e0945735a8eb3246f6de64df5bcd80"
+        },
+        {
+          "path": "MongeAmpere/Defs/HolderNormLE.lean",
+          "sha256": "9f4b4cd8a63dc364e8c0d694895e334ea11c44482ceb73d1b2962bb26fb8f11a"
+        },
+        {
+          "path": "MongeAmpere/Defs/IsLocallyHolderOn.lean",
+          "sha256": "07fafbf133fa5452a2e0b1c572892aa2f915928f1436328d72d63e852c0bdc30"
+        }
+      ],
+      "state": "SEALED",
+      "prefix_sha256": "aa3534ce7f6733058b8429cb148d7caf53262dbb4c55334582209f0f8dd5c442",
+      "suffix_sha256": "ac13d7bbdc4b6e0b15c0ab3c3507259d8cc471773cc031ebfae3aac3eac31caf",
+      "draft_allowlist": {
+        "frozen_paths": [],
+        "audit_paths": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+name = "monge_ampere"
+version = "0.1.0"
+keywords = ["math"]
+license = "Apache-2.0"
+licenseFiles = ["LICENSE"]
+defaultTargets = ["MongeAmpere"]
+
+[leanOptions]
+pp.unicode.fun = true # pretty-prints `fun a ↦ b`
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+# Pinned: the library is checked against exactly this version. Do not run `lake update`.
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.0-rc2"
+
+[[lean_lib]]
+name = "MongeAmpere"
+# Build every module, including proved lemmas that no public theorem imports.
+globs = ["MongeAmpere", "MongeAmpere.+"]
+
+# The statements that `lake comparator` checks the library against (see `comparator.json`). Not a
+# default target: every proof in it is a deliberate `sorry`.
+[[lean_lib]]
+name = "MongeAmpereChallenge"
